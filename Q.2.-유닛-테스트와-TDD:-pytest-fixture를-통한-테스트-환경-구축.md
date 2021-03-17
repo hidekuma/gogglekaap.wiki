@@ -14,5 +14,6 @@
 
 #### 레퍼런스
 - https://docs.pytest.org/en/stable/contents.html
+- https://docs.pytest.org/en/stable/reference.html#pytest-fixture
 
 
