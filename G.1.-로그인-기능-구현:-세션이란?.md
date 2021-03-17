@@ -3,7 +3,7 @@
 
 #### HTTP (Hyper Text Transfer Protocol)
 우리가 평소 웹을 이용할 때, 자연스럽게 사용되는 **비연결성 프로토콜**입니다. 
-단순히 요청(Request)이 오면, 그에 맞는 응답(Response)을 해주며, 여러가지 타입의 정보(HTML, JSON 등)를 주고받을 수 있는 녀석입니다.
+<br/>단순히 요청(Request)이 오면, 그에 맞는 응답(Response)을 해주며, 여러가지 타입의 정보(HTML, JSON 등)를 주고받을 수 있는 녀석입니다.
 
 ![SoWkIImgAStDuU9opibCpIjHqBLJ24ujAaijKh1Iy0W92L08IYqiJIqkuOAA0kMXAk7onGNvUSMfN5mEgNafGAC0](https://user-images.githubusercontent.com/35549955/111439546-d53ef480-8748-11eb-9820-2c06b99f421d.png)
 
