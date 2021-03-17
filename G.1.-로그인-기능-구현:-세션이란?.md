@@ -30,3 +30,5 @@
 ![VP6nIiH048RxVOeXwSG4Bwck4T5AK1jBiPXa9rvWiu5aJnGHB5BOQt751Qxm2HJ1mZVA-WucbzqGDSXM___FxCn-Ur0gBDGo4omfC2DmchTt_RZIzGhqUgCt3ytJYmDkijSTk6CovmH78YMfPcCHZ4NO2yVtVGUm19uhHToOVGdimDasYqKgIKbsp-m6kbethnNe-kFhkMhgJyUEFQVYceePk2ZIc2AnfB4V_F5_pPyew3k7](https://user-images.githubusercontent.com/35549955/111476773-d0426b00-8771-11eb-9852-dc97552c6d22.png)
 
 우리는 학습이 목적이므로, 서버 1대와 서버의 메모리 자원을 이용합니다.
+
+----
