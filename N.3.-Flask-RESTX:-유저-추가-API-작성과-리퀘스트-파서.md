@@ -1,1 +1,8 @@
 ## 유저 추가 API 작성과 리퀘스트 파서
+
+#### 소스버전
+- https://github.com/hidekuma/gogglekaap/compare/1.18.0...1.19.0
+
+#### TODO
+- [ ] 추가시, WTF 장애 - 개발환경에서 WTF_CSRF_ENABLED 설정
+- [ ] 유저 생성 API 작성
