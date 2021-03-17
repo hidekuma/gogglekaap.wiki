@@ -21,7 +21,8 @@
 #### Cookie & Session
 ![XPB1IiD048Rl-nG3NYmgUCv1fVQW1r6qBv2qMmYcIMqseeXGQpm84GzQq99AH0GF2a4g1lI9kfDtS98cDLN1x27iPlxlt_apAxPGsy9f6enfrW6W7s3G0VmOnbTFiHl2h8myEVZ4VaZd9LQp38FNX6wPDgnQrgxEMOlqUarlgQQ0LKFdfc3Sh1Ci8xg-V7K11r5yxH89PXgBoPhIxV3sFczFqJTuqseVihegL4srELJA4wpg](https://user-images.githubusercontent.com/35549955/111445444-c3605000-874e-11eb-921d-801cd50a7599.png)
 
-세션은 서버에 저장되기 때문에, 트래픽이 몰리거나 사용 유저들이 많아지게 되면 그만큼 만들어야고 관리해야할 세션이 늘어납니다. 이는 곧, 메모리 리크 장애가 발생합니다.
+세션은 서버에 저장되기 때문에, 트래픽이 몰리거나 사용 유저들이 많아지게 되면 그만큼 만들어야고 관리해야할 세션이 늘어납니다. 
+<br/>이는 곧, 메모리 리크 장애로 이어집니다.
 
 ![SoWkIImgAStDuKehIinDLL1wlNdhcuuPR-REK7WpPy6R1Gsl9ozHKb1ECm11XMgklFoKL0NddCpKl193P8uHCiSOmb7IqzDJKaWiLaZ9Bob9JK5MuSTL2-46fnQLfHO1BKXB0WAkv9pyqXG5tzJS_A9ABYweFGgwqSf5gIcnkdOmvLOAGQc5fQd59L0bHeIL6EDJ0d4WOKFyy2dXWeeOQEf6bsHa9cVdfHONsvheG3He642z](https://user-images.githubusercontent.com/35549955/111476287-5f02b800-8771-11eb-8828-ea02bc4f8bb2.png)
 
