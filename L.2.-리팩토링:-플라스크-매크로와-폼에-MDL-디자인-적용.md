@@ -13,3 +13,4 @@
 - [ ] CSSVars 적용
 - [ ] 회원가입, 로그인 페이지 MDL 디자인 적용
 - [ ] _mdlforms를 통해 MDL 폼 필드 작성 자동화하기
+- [ ] _error.html에 디자인 적용
