@@ -4,14 +4,15 @@
 - https://github.com/hidekuma/gogglekaap/compare/1.12.0...1.13.0
 
 #### TODO
-- [ ] ORM이란?
+- [ ] ORM 이란?
 - [ ] flask config 설정
-- [ ] Migrate Init
-- [ ] pip install flask-migrate
-- [ ] requirements.txt
+- [ ] pip install flask-migrate (flask-sqlalchemy는 내포되어있음)
+- [ ] Migrate 설정
+- [ ] SQlAlchemy 설정
+- [ ] requirements.txt 반영
 - [ ] flask db init
-- [ ] 마이그레이션 폴더확인
 - [ ] pymysql 설치
+- [ ] migrations 폴더 확인
 
 ---- 
 
