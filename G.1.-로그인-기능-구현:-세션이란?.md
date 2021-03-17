@@ -18,9 +18,7 @@
 
 ----
 
-#### Cookie
-
-#### Session
+#### Cookie & Session
 
 ![XL9TIy9W5Bv_VyK1RvGAkjv5YNbH5v6aVy2FLnZfPZgbY41jNGH65ocep9X4u4N14AD1_YBVi__GsTpCfT1sCTwpvsFFinElQTcgLY-N6CkfLu26YMOJy7lcF4yStOAei3jYDCUXHVCOgn1OpikLhAB1aQfUo3myAibSqHXN2YJcA-g6cEg08zlfwgG4aUA-UuTuQLvjy6feTChBQ](https://user-images.githubusercontent.com/35549955/111442772-0b31a800-874c-11eb-940e-a34cd6b147e4.png)
 
