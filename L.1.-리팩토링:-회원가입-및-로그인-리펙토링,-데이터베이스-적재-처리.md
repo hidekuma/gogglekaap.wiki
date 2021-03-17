@@ -4,10 +4,11 @@
 - https://github.com/hidekuma/gogglekaap/compare/1.14.0...1.15.0
   - 메모리 기반 -> 데이터베이스 기반
 - https://github.com/hidekuma/gogglekaap/compare/1.15.0...1.15.1
-  - g 컨텍스트 이용하기
+  - g 컨텍스트 이용하기 (db, user)
 
 #### TODO
 - [ ] 로그인, 회원가입 페이지 변경
 - [ ] 모델 classmethod 생성 (유저 아이디 기반 조회쿼리)
 - [ ] 메모리 기반 로그인에서 데이터베이스 기반 로그인으로 변경
 - [ ] 리퀘스트 훅을 통해 유저 세션 g 컨텍스트에 담기
+- [ ] 리퀘스트 훅을 통해 디비 세션 g 컨텍스트에 담기
