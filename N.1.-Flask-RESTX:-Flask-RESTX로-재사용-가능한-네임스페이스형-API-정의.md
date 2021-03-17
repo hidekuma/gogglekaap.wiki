@@ -7,3 +7,5 @@
 - [ ] Flask resetx설치 및 정의
 - [ ] 네임스페이스 처리 및 블루프린트 등록
 - [ ] requirements.txt 반영
+
+----
