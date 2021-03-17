@@ -27,3 +27,5 @@ mysql:5.7 \ # MySQL 5.7버전을 이용할 것이다.
 .mode column # 컬럼형식으로 보기
 pragma table_info('user') #테이블 정보보기
 ```
+
+----
