@@ -10,3 +10,5 @@
 - [ ] auth_form에 필드 추가하기
 - [ ] login.html, register.html 폼 필드 뷰로 재현하기
 - [ ] form.errors 확인해보기
+
+----
