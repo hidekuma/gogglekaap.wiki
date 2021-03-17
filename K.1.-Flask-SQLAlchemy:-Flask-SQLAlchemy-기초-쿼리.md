@@ -1,1 +1,9 @@
 ## Flask SQLAlchemy 기초 쿼리
+
+#### TODO
+- [ ] 가지고 놀아보기
+
+---- 
+
+#### 레퍼런스
+- https://flask-sqlalchemy.palletsprojects.com/en/2.x/
