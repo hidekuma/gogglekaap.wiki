@@ -104,9 +104,4 @@
         <li class="Box-row wiki-more-pages">
           <strong><a class="d-block" href="/hidekuma/gogglekaap/wiki/Q.3.-%EC%9C%A0%EB%8B%9B-%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%99%80-TDD:-pytest-%ED%85%8C%EC%8A%A4%ED%8A%B8-%ED%8C%8C%EC%9D%BC-%EB%B6%84%EB%A6%AC-%EA%B4%80%EB%A6%AC">Q.3. 유닛 테스트와 TDD: pytest 테스트 파일 분리 관리</a></strong>
         </li>
-        <li class="Box-row wiki-more-pages-link">
-          <button type="button" class="f6 mx-auto btn-link Link--muted js-wiki-more-pages-link">
-            Show 20 more pages…
-          </button>
-        </li>
     </ul>
