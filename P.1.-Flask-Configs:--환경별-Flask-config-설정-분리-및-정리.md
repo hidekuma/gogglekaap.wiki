@@ -6,3 +6,8 @@
 #### TODO
 - [ ] 관리되지않는 config 파일 별도로 관리하기
 - [ ] 스테이지 나누기
+
+----
+
+#### 레퍼런스
+- https://flask.palletsprojects.com/en/1.1.x/config/
