@@ -39,3 +39,5 @@
 #### 레퍼런스
 - https://flask-docs-kr.readthedocs.io/ko/latest/appcontext.html
 - https://flask.palletsprojects.com/en/1.1.x/api/#flask.Flask.before_request
+
+----
