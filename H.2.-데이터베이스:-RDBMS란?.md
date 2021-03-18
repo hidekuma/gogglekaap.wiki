@@ -1,11 +1,54 @@
 ## RDBMS란?
 관계형 데이터베이스(Relational Database Managaement System, RDBMS)의 약자
+<br/>저번 시간에 띄운 MySQL 또한 RDBMS이다.
+
+#### TODO
+- [ ] 프라이머리 키
+- [ ] 외래키
+
+----
 
 #### 엑셀을 상상해보자
+아래와 같은 형태를 `table`이라고 합니다.
 | id | username | user_id | password |
 |-|-|-|-|
 |1|히데쿠마|hidekuma|123456|
 |2|유저이름|helloworld|123456|
-우리가 흔히 액셀작업을 할 때, 이렇게 행과 열을 만들어 작업을 합니다.
-RDBMS에서도 마찬가지로 상기와 흡사한 형태를 가집니다.
 
+액셀과 마찬가지로, RDBMS에서도 `table`은 이렇게 `행:column`과 `열:row`을 가집니다.
+```bash
+mysql> use testdb;
+Database changed
+
+mysql> create table user(id int(11), username varchar(20));
+Query OK, 0 rows affected (0.03 sec)
+
+mysql> insert into user values(1, 'tester');
+Query OK, 1 row affected (0.01 sec)
+
+mysql> select * from user;
++------+----------+
+| id   | username |
++------+----------+
+|    1 | tester   |
++------+----------+
+1 row in set (0.00 sec)
+```
+
+유저 테이블의 id를 이용하여 memo 테이블을 만들어보자
+
+```bash
+mysql> create table memo(id int(11), user_id int(11), content varchar(100));
+Query OK, 0 rows affected (0.04 sec)
+
+mysql> insert into memo(id, user_id, content) values(1,1,'test');
+Query OK, 1 row affected (0.01 sec)
+
+mysql> select * from memo;
++------+---------+---------+
+| id   | user_id | content |
++------+---------+---------+
+|    1 |       1 | test    |
++------+---------+---------+
+1 row in set (0.00 sec)
+```
