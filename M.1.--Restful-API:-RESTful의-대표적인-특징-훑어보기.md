@@ -121,6 +121,9 @@ http://test.com/api/backenddevelopers/1 (0)
 #### 도움이 될만한 영상
 - [네이버 D2: 그런 REST API로 괜찮은가](https://www.youtube.com/watch?v=RP_f5dMoHFc) _<출처: 네이버 D2 유튜브>_
 
+----
 
 #### 레퍼런스
 - https://williamdurand.fr/2014/02/14/please-do-not-patch-like-an-idiot/
+
+----
