@@ -72,6 +72,7 @@
 
 #### 프런트엔드
 ![css](https://media.giphy.com/media/yYSSBtDgbbRzq/giphy.gif)
+
 Flask 강의로 프런트 영역은 주의깊게 다루지 않을 예정이고, 관련 소스코드를 제공할 예정입니다.
 Chrome, 데스크탑 환경에서 정상동작합니다.
 - [Google font](https://fonts.google.com/)
