@@ -62,4 +62,62 @@ mysql> select * from memo;
 
 테이블과 테이블을 관계를 맺을 때 사용하는 것이 외래키이고, 테이블의 id가 기본키에 적합합니다.
 <br/>그리고 이렇게, 테이블과 테이블이 관계를 맺는 것이 RDBMS의 주요 특징입니다.
+
+----
+
+#### 관계성을 가지는 테이블 만들기
+##### 유저테이블 기본키 반영
+```bash
+mysql> create table user(id int(11) not null, username varchar(20) not null, primary key (id));
+Query OK, 0 rows affected (0.04 sec)
+
+mysql> show keys from user;
++-------+------------+----------+--------------+-------------+-----------+-------------+----------+--------+------+------------+---------+---------------+
+| Table | Non_unique | Key_name | Seq_in_index | Column_name | Collation | Cardinality | Sub_part | Packed | Null | Index_type | Comment | Index_comment |
++-------+------------+----------+--------------+-------------+-----------+-------------+----------+--------+------+------------+---------+---------------+
+| user  |          0 | PRIMARY  |            1 | id          | A         |           0 |     NULL | NULL   |      | BTREE      |         |               |
++-------+------------+----------+--------------+-------------+-----------+-------------+----------+--------+------+------------+---------+---------------+
+1 row in set (0.00 sec)
+
+mysql> describe user;
++----------+-------------+------+-----+---------+-------+
+| Field    | Type        | Null | Key | Default | Extra |
++----------+-------------+------+-----+---------+-------+
+| id       | int(11)     | NO   | PRI | NULL    |       |
+| username | varchar(20) | NO   |     | NULL    |       |
++----------+-------------+------+-----+---------+-------+
+2 rows in set (0.01 sec)
+```
+##### 메모테이블 기본키 반영 및 유저테이블 id와 외래키 관계 맺기
+```bash
+mysql> create table memo(id int(11) not null, user_id int(11) not null, content varchar(20) not null, primary key(id), foreign key(user_id) references user(id));
+Query OK, 0 rows affected (0.05 sec)
+
+mysql> show keys from memo;
++-------+------------+----------+--------------+-------------+-----------+-------------+----------+--------+------+------------+---------+---------------+
+| Table | Non_unique | Key_name | Seq_in_index | Column_name | Collation | Cardinality | Sub_part | Packed | Null | Index_type | Comment | Index_comment |
++-------+------------+----------+--------------+-------------+-----------+-------------+----------+--------+------+------------+---------+---------------+
+| memo  |          0 | PRIMARY  |            1 | id          | A         |           0 |     NULL | NULL   |      | BTREE      |         |               |
+| memo  |          1 | user_id  |            1 | user_id     | A         |           0 |     NULL | NULL   |      | BTREE      |         |               |
++-------+------------+----------+--------------+-------------+-----------+-------------+----------+--------+------+------------+---------+---------------+
+2 rows in set (0.00 sec)
+
+mysql> describe memo;
++---------+-------------+------+-----+---------+-------+
+| Field   | Type        | Null | Key | Default | Extra |
++---------+-------------+------+-----+---------+-------+
+| id      | int(11)     | NO   | PRI | NULL    |       |
+| user_id | int(11)     | NO   | MUL | NULL    |       |
+| content | varchar(20) | NO   |     | NULL    |       |
++---------+-------------+------+-----+---------+-------+
+3 rows in set (0.00 sec)
+
+mysql>
+```
+
+----
+
+#### 레퍼런스
+- https://www.w3schools.com/sql/sql_foreignkey.asp
+
 ----
