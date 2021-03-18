@@ -94,7 +94,6 @@ mysql> show databases;
 +--------------------+
 5 rows in set (0.00 sec)
 
-mysql> SELECT default_character_set_name, DEFAULT_COLLATION_NAME FROM information_schema.SCHEMATA;
 mysql> select * from information_schema.SCHEMATA;
 +--------------+--------------------+----------------------------+------------------------+----------+
 | CATALOG_NAME | SCHEMA_NAME        | DEFAULT_CHARACTER_SET_NAME | DEFAULT_COLLATION_NAME | SQL_PATH |
@@ -110,7 +109,7 @@ mysql> select * from information_schema.SCHEMATA;
 ----
 #### MySQL에서 한국어 입력 가능하게 하기
 ```bash
-mysql> SELECT default_character_set_name, DEFAULT_COLLATION_NAME FROM information_schema.SCHEMATA;
+mysql> select * from information_schema.SCHEMATA;
 mysql> show full columns from '테이블명';
 mysql> alter table '테이블명' convert to character set utf8;
 ```
