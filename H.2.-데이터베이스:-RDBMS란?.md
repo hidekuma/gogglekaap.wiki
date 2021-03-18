@@ -68,8 +68,8 @@ mysql> select * from memo;
 #### 관계성을 가지는 테이블 만들기
 ##### 유저테이블 기본키 반영
 ```bash
-mysql> create table user(id int(11) not null, username varchar(20) not null, primary key (id));
-Query OK, 0 rows affected (0.04 sec)
+mysql> create table user(id int(11) not null auto_increment, username varchar(20) not null, primary key (id));
+Query OK, 0 rows affected (0.03 sec)
 
 mysql> show keys from user;
 +-------+------------+----------+--------------+-------------+-----------+-------------+----------+--------+------+------------+---------+---------------+
@@ -80,18 +80,18 @@ mysql> show keys from user;
 1 row in set (0.00 sec)
 
 mysql> describe user;
-+----------+-------------+------+-----+---------+-------+
-| Field    | Type        | Null | Key | Default | Extra |
-+----------+-------------+------+-----+---------+-------+
-| id       | int(11)     | NO   | PRI | NULL    |       |
-| username | varchar(20) | NO   |     | NULL    |       |
-+----------+-------------+------+-----+---------+-------+
-2 rows in set (0.01 sec)
++----------+-------------+------+-----+---------+----------------+
+| Field    | Type        | Null | Key | Default | Extra          |
++----------+-------------+------+-----+---------+----------------+
+| id       | int(11)     | NO   | PRI | NULL    | auto_increment |
+| username | varchar(20) | NO   |     | NULL    |                |
++----------+-------------+------+-----+---------+----------------+
+2 rows in set (0.00 sec)
 ```
 ##### 메모테이블 기본키 반영 및 유저테이블 id와 외래키 관계 맺기
 ```bash
-mysql> create table memo(id int(11) not null, user_id int(11) not null, content varchar(20) not null, primary key(id), foreign key(user_id) references user(id));
-Query OK, 0 rows affected (0.05 sec)
+mysql> create table memo(id int(11) not null auto_increment, user_id int(11) not null, content varchar(20) not null, primary key(id), foreign key(user_id) references user(id));
+Query OK, 0 rows affected (0.04 sec)
 
 mysql> show keys from memo;
 +-------+------------+----------+--------------+-------------+-----------+-------------+----------+--------+------+------------+---------+---------------+
@@ -103,13 +103,13 @@ mysql> show keys from memo;
 2 rows in set (0.00 sec)
 
 mysql> describe memo;
-+---------+-------------+------+-----+---------+-------+
-| Field   | Type        | Null | Key | Default | Extra |
-+---------+-------------+------+-----+---------+-------+
-| id      | int(11)     | NO   | PRI | NULL    |       |
-| user_id | int(11)     | NO   | MUL | NULL    |       |
-| content | varchar(20) | NO   |     | NULL    |       |
-+---------+-------------+------+-----+---------+-------+
++---------+-------------+------+-----+---------+----------------+
+| Field   | Type        | Null | Key | Default | Extra          |
++---------+-------------+------+-----+---------+----------------+
+| id      | int(11)     | NO   | PRI | NULL    | auto_increment |
+| user_id | int(11)     | NO   | MUL | NULL    |                |
+| content | varchar(20) | NO   |     | NULL    |                |
++---------+-------------+------+-----+---------+----------------+
 3 rows in set (0.00 sec)
 ```
 
@@ -117,5 +117,6 @@ mysql> describe memo;
 
 #### 레퍼런스
 - https://www.w3schools.com/sql/sql_foreignkey.asp
+- https://www.w3schools.com/sql/sql_autoincrement.asp
 
 ----
