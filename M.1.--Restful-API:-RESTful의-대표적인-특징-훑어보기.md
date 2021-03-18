@@ -3,6 +3,10 @@ Representational State Transfer의 약자입니다. (Roy fielding)
 - 규칙보다는 가이드입니다. RESTful 하게 API를 설계할지 말지는 개발자의 선택입니다. 
 - RESTful하지 않다고 나쁜 API는 아닙니다.
 
+먼저 RESTful의 특징은 아래 내용말고도 무수히 많습니다. 따라서 RESTful 한 API를 만들기 위해선 너무나 많은 시간과 노력이 필요합니다.
+<br/> 어쩌면 우리가 흔히 말하고 있는 REST한 API들은 알고보면 REST하지 않기까지도 합니다.
+
+우리가 이번 강의에서 만들게 될 API는 일정부분 REST의 규칙을 따라 학습용도로 재현해볼 것 입니다.
 ### REST의 구성요소
 - 자원
 - 행위
