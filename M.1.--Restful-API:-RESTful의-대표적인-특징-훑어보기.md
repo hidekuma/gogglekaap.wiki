@@ -1,12 +1,12 @@
 ## RESTful의 대표적인 특징 훑어보기
 Representational State Transfer의 약자입니다. (Roy fielding)
-- 규칙보다는 가이드입니다. RESTful 하게 API를 설계할지 말지는 개발자의 선택입니다. 
-- RESTful하지 않다고 나쁜 API는 아닙니다.
 
-먼저 RESTful의 특징은 아래 내용말고도 무수히 많습니다. 따라서 RESTful 한 API를 만들기 위해선 너무나 많은 시간과 노력이 필요합니다.
-<br/> 어쩌면 우리가 흔히 말하고 있는 REST한 API들은 알고보면 REST하지 않기까지도 합니다.
+### 아셔야할 점
+- 규칙보다는 가이드입니다. 즉, 누구나 따라야 하는 법은 아닙니다.
+- RESTful 하게 API를 설계할지 말지는 개발자의 선택입니다. 
+- RESTful 하지 않다고 나쁜 API는 아닙니다. 다만, 웹 발전적이라고는 말할 수 없습니다.
+- RESTful 의 특징은 아래 내용말고도 무수히 많습니다. 
 
-우리가 이번 강의에서 만들게 될 API는 일정부분 REST의 규칙을 따라 학습용도로 재현해볼 것 입니다.
 ### REST의 구성요소
 - 자원
 - 행위
@@ -18,12 +18,15 @@ Representational State Transfer의 약자입니다. (Roy fielding)
 
 ### 예시로 훓어보기
 #### 메서드 별 역할
+메서드가 잘모르시는 분들은 HTTP 메서드에 대해 공부하시면 좋습니다.
 |METHOD|Role|CRUD|
 |:-:|:-:|:-:|
 |POST|리소스 생성|C|
 |GET|리소스 조회|R|
 |PUT|리소스 교체 (없을 경우 생성)|U|
 |DELETE|리소스 삭제|D|
+
+#### 자원의 표현과 행위 예시
 
 - 메모 데이터 조회할 경우
 ```
@@ -111,3 +114,4 @@ http://test.com/api/backenddevelopers/1 (0)
 
 #### 도움이 될만한 영상
 - [네이버 D2: 그런 REST API로 괜찮은가](https://www.youtube.com/watch?v=RP_f5dMoHFc) _<출처: 네이버 D2 유튜브>_
+- https://williamdurand.fr/2014/02/14/please-do-not-patch-like-an-idiot/
