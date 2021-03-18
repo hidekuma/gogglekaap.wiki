@@ -98,8 +98,8 @@ mysql> show databases;
 ----
 #### MySQL에서 한국어 입력 가능하게 하기
 ```bash
-show full columns from '테이블명';
-alter table '테이블명' convert to character set utf8;
+mysql> show full columns from '테이블명';
+mysql> alter table '테이블명' convert to character set utf8;
 ```
 
 ----
