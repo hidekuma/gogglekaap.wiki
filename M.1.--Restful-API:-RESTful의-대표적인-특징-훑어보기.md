@@ -63,13 +63,16 @@ PUT http://test.com/api/memos/update/1(X)
 
 예를 들어, 아래와 같은 자원이 있고, user_id 값만 변경을 하고 싶을경우
 ```json
+GET /api/users/1
 {
+    "id": 1,
     "user_id": "hidekuma",
     "user_name": "히데쿠마"
 }
 ```
 아래와 같이 데이터를 PUT 메서드 통해 호출 시
 ```json
+PUT /api/users/1
 {
     "user_id": "new_user_id"
 }
@@ -78,9 +81,18 @@ PUT http://test.com/api/memos/update/1(X)
 <br/>PATCH 메서드를 사용하면 user_id만 변경하여, 원하는 결과를 얻을 수 있습니다.
 ```json
 {
+    "id": 1,
     "user_id": "hidekuma",
     "user_name": null
 }
+```
+
+##### PATCH 호출 예시
+```
+PATCH PUT /api/users/1
+[
+    { "op": "replace", "path": "/user_name", "value": "new_user_id" }
+]
 ```
 
 ----
@@ -114,4 +126,7 @@ http://test.com/api/backenddevelopers/1 (0)
 
 #### 도움이 될만한 영상
 - [네이버 D2: 그런 REST API로 괜찮은가](https://www.youtube.com/watch?v=RP_f5dMoHFc) _<출처: 네이버 D2 유튜브>_
+
+
+#### 레퍼런스
 - https://williamdurand.fr/2014/02/14/please-do-not-patch-like-an-idiot/
