@@ -1,7 +1,7 @@
 ## Flask SQLAlchemy 기초 쿼리
 
 #### TODO
-- [ ] 가지고 놀아보기
+- [ ] flask shell > 가지고 놀아보기
 
 ---- 
 
