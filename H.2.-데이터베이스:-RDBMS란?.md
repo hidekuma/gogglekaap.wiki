@@ -111,8 +111,6 @@ mysql> describe memo;
 | content | varchar(20) | NO   |     | NULL    |       |
 +---------+-------------+------+-----+---------+-------+
 3 rows in set (0.00 sec)
-
-mysql>
 ```
 
 ----
