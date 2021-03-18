@@ -1,7 +1,7 @@
 ## RESTful의 대표적인 특징 훑어보기
 Representational State Transfer의 약자입니다. (Roy fielding)
 
-### 아셔야할 점
+### 먼저 아셔야할 점
 - 규칙보다는 가이드입니다. 즉, 누구나 따라야 하는 법은 아닙니다.
 - RESTful 하게 API를 설계할지 말지는 개발자의 선택입니다. 
 - RESTful 하지 않다고 나쁜 API는 아닙니다. 다만, 웹 발전적이라고는 말할 수 없습니다.
