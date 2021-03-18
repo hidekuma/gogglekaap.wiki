@@ -7,7 +7,6 @@
     - [docker for window](https://docs.docker.com/docker-for-windows/install/)
   - [docker-compose](https://docs.docker.com/compose/install/)
 - [ ] 도커로 mysql 세팅
-- [ ] sqlite 세팅
 
 ----
 
@@ -114,16 +113,6 @@ docker run --rm -d --name gk-db \ # 도커를 실행(run)할건데 컨테이너 
 mysql:5.7 \ # MySQL 5.7버전을 이용할 것이다.
 --character-set-server=utf8 \ # 한국어 지원을 위해 utf-8설정을 진행한다.
 --collation-server=utf8_general_ci
-```
-
-#### Sqlite
-```bash
-# sqlite cli
-.header on # 헤더추가
-.mode column # 컬럼형식으로 보기
-pragma table_info('user') #테이블 정보보기
-show create database test;
- select * FROM information_schema.SCHEMATA;
 ```
 
 ----
