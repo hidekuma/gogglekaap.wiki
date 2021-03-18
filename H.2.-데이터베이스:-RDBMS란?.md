@@ -117,6 +117,21 @@ mysql> describe memo;
 
 ----
 
+#### ACID
+##### Atomicity(원자성)
+- 작업이 실패되면 모두 실패하고, 성공하려면 모두 성공해야 합니다. (애매한 상태가 없어야 한다.)
+
+##### Consistency(일관성)
+- 작업이 수행 후, 데이터베이스의 데이터는 모두 일관되어야 합니다.
+
+##### Isolation(격리성)
+-  각 작업은 분리되어있어야 합니다.
+
+##### Durability(지속성)
+- 작업이 성공하면, 영구적으로 보존되어야 합니다.
+
+----
+
 #### 레퍼런스
 - https://www.w3schools.com/sql/sql_foreignkey.asp
 - https://www.w3schools.com/sql/sql_autoincrement.asp
