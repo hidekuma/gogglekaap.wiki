@@ -6,6 +6,7 @@ Representational State Transfer의 약자입니다. (Roy fielding)
 - RESTful 하게 API를 설계할지 말지는 개발자의 선택입니다. 
 - RESTful 하지 않다고 나쁜 API는 아닙니다. 다만, 웹 발전적이라고는 말할 수 없습니다.
 - RESTful 의 특징은 아래 내용말고도 무수히 많습니다. 
+- 따라서, RESTful 한 API를 만들기 위해선 너무나 많은 시간과 노력이 필요합니다.
 
 ### REST의 구성요소
 - 자원
@@ -78,7 +79,6 @@ PUT /api/users/1
 }
 ```
 같이 전달하지 않은 값은 제거됩니다. 해당 예시에선 user_name이 초기화 되었습니다.
-<br/>PATCH 메서드를 사용하면 user_id만 변경하여, 원하는 결과를 얻을 수 있습니다.
 ```json
 {
     "id": 1,
@@ -88,8 +88,9 @@ PUT /api/users/1
 ```
 
 ##### PATCH 호출 예시
+PATCH 메서드를 사용하면 user_id만 변경하여, 원하는 결과를 얻을 수 있습니다.
 ```
-PATCH PUT /api/users/1
+PATCH /api/users/1
 [
     { "op": "replace", "path": "/user_name", "value": "new_user_id" }
 ]
@@ -114,15 +115,8 @@ http://test.com/api/backenddevelopers/1 (0)
 ```
 
 ----
-
-대표적인 특징들에 대해서 알아봤스
-이 외에도 RESTful 한 API를 만들기 위해선 너무나 많은 시간과 노력이 필요합니다.
-흔히 우리가 말하고 있는 REST한 API들은 알고보면 REST하지 않기도 합니다.
-어느정도 수준을 맞추면 REST하다고 우리가 말할 뿐이고, Roy fielding이 이것을 매우 싫어합니다.
-
-우리가 이번 강의에서 만들게 될 API는 일정부분 REST의 규칙을 따라 학습용도로 재현해볼 것 입니다.
-
-----
+#### 추가적으로 공부하면 좋은 것들
+- [HTTP Status codes](https://developer.mozilla.org/ko/docs/Web/HTTP/Status)
 
 #### 도움이 될만한 영상
 - [네이버 D2: 그런 REST API로 괜찮은가](https://www.youtube.com/watch?v=RP_f5dMoHFc) _<출처: 네이버 D2 유튜브>_
