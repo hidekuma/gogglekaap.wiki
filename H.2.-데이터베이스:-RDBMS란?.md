@@ -15,7 +15,7 @@
 |2|유저이름|helloworld|123456|
 
 위와 같은 형태를 `table`이라고 합니다.
-액셀과 마찬가지로, RDBMS에서도 `table`은 이렇게 `행:column`과 `열:row`을 가집니다.
+<br/>액셀과 마찬가지로, RDBMS에서도 `table`은 이렇게 `행:column`과 `열:row`을 가집니다.
 ```bash
 mysql> use testdb;
 Database changed
@@ -61,4 +61,5 @@ mysql> select * from memo;
 - [ ] id값을 고유화하기
 
 테이블과 테이블을 관계를 맺을 때 사용하는 것이 외래키이고, 테이블의 id가 기본키에 적합합니다.
+<br/>그리고 이렇게, 테이블과 테이블이 관계를 맺는 것이 RDBMS의 주요 특징입니다.
 ----
