@@ -1,15 +1,26 @@
-## RESTful이란?
-Representational State Transfer의 약자입니다.
+## RESTful의 대표적인 특징 훑어보기
+Representational State Transfer의 약자입니다. (Roy fielding)
+- 규칙보다는 가이드입니다. RESTful 하게 API를 설계할지 말지는 개발자의 선택입니다. 
+- RESTful하지 않다고 나쁜 API는 아닙니다.
 
 ### REST의 구성요소
-포인트는, URL을 통해 <U>자원</U>을 <U>표현</U>하고 접근 자원에 대한 <U>행위</U>를 METHOD로 구분한다는 점입니다.
 - 자원
 - 행위
 - 표현
 
+포인트는, URL을 통해 <U>자원</U>을 <U>표현</U>하고 접근 자원에 대한 <U>행위</U>를 METHOD로 구분한다는 점입니다.
+
 ---- 
 
-### 자원의 표현
+### 예시로 훓어보기
+#### 메서드 별 역할
+|METHOD|Role|CRUD|
+|:-:|:-:|:-:|
+|POST|리소스 생성|C|
+|GET|리소스 조회|R|
+|PUT|리소스 교체 (없을 경우 생성)|U|
+|DELETE|리소스 삭제|D|
+
 - 메모 데이터 조회할 경우
 ```
 GET http://test.com/api/memos/1 (O)
@@ -36,16 +47,13 @@ PUT http://test.com/api/memos/update/1(X)
 
 ----
 
-### 메서드 별 역할
-|METHOD|Role|
-|-|-|
-|GET|리소스 조회|
-|POST|리소스 생성|
-|PUT|리소스 교체|
-|PATCH|리소스 부분교체|
-|DELETE|리소스 삭제|
 
 #### PATCH와 PUT의 차이
+|METHOD|Role|CRUD|
+|:-:|:-:|:-:|
+|PUT|리소스 교체 (없을 경우 생성)|U|
+|PATCH|리소스 부분 교체|U|
+
 예를 들어, 아래와 같은 자원이 있고, user_id 값만 변경을 하고 싶을경우
 ```json
 {
@@ -72,10 +80,13 @@ PUT http://test.com/api/memos/update/1(X)
 ### 추가예시
 #### 계층관계 표현
 ```
-http://test.com/api/backends/languages/pythons
+http://test.com/api/backends/languages/pythons/{version}
 ```
 
-#### 대문자와 밑줄(_)은 사용하지 않고, 확장자는 URI에서 제거한다. 가독성을 위한 하이픈(-)은 사용가능.
+#### URI 설계 포인트
+-  대문자와 밑줄(_)은 사용하지 않는다.
+  - 가독성을 위해 써야한다면, 하이픈(-)을 사용한다.
+-  확장자는 URI에서 제거한다. 
 ```
 http://test.com/API/Backends/Languages (x)
 http://test.com/api/backend_developers/1 (x)
@@ -83,9 +94,14 @@ http://test.com/api/backend-developers/1 (0)
 http://test.com/api/backenddevelopers/1 (0) 
 ```
 
+----
+
+대표적인 특징들에 대해서 알아봤스
 이 외에도 RESTful 한 API를 만들기 위해선 너무나 많은 시간과 노력이 필요합니다.
 흔히 우리가 말하고 있는 REST한 API들은 알고보면 REST하지 않기도 합니다.
 어느정도 수준을 맞추면 REST하다고 우리가 말할 뿐이고, Roy fielding이 이것을 매우 싫어합니다.
+
+우리가 이번 강의에서 만들게 될 API는 일정부분 REST의 규칙을 따라 학습용도로 재현해볼 것 입니다.
 
 ----
 
