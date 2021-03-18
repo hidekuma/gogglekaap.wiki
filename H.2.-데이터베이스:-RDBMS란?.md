@@ -112,7 +112,8 @@ mysql> describe memo;
 +---------+-------------+------+-----+---------+----------------+
 3 rows in set (0.00 sec)
 ```
-- [ ] 오토인크리먼트 재현 및 듀플리케이트 엔트리 장애
+- [ ] 오토인크리먼트 및 듀플리케이트 엔트리 장애 재현 (Duplicate entry '1' for key 'PRIMARY)
+- [ ] 관계없는 엉뚱한 데이터 넣을 시, 제약 장애 재현(a foreign key constraint fails)
 
 ----
 
