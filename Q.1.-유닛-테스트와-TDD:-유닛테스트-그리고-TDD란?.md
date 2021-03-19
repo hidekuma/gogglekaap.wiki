@@ -12,7 +12,7 @@
 #### 유닛테스트
 ![SoWkIImgAStDuIhEpimhI2nAp5KeBgdCIGMIHPd9O1ckLnlclDumHq7NJk5jQy-RhYLlktPmmLaWuTSRDhpjNyF5vP2QbmBK0G00](https://user-images.githubusercontent.com/35549955/111724610-de46d780-88a8-11eb-839d-2ea7be57472c.png)
 
-개발을 진행하고, 개발된 프로그래밍을 검증하기위한 테스트 코드를 작성합니다.                                  
+개발을 진행하고, 개발된 프로그램을 검증하기위한 테스트 코드를 작성합니다.                                  
 
 #### TDD
 ![SoWkIImgAStDuIhEpimhI2nAp5KeBgdCIGMIHPd9O1ckjwqzRxgMlEtQeQ1hf_1gmvpN6-OeS45fe8Z2wmqRtlQluU9oICrB0Me00000](https://user-images.githubusercontent.com/35549955/111724604-dd15aa80-88a8-11eb-957b-5099309c7db3.png)
