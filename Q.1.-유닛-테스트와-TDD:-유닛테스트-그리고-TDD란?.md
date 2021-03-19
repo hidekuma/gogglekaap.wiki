@@ -1,8 +1,8 @@
 ## 유닛테스트 그리고 TDD란?
 ### 유닛테스트
-단위 테스트라고도 하며, 작성된 프로그램에서 소스 코드의 특정 모듈이 의도된 대로 정확히 작동하는지 검증하는 절차.
+단위 테스트라고도 하며, 작성된 프로그램에서 소스 코드의 특정 모듈이 의도된 대로 정확히 작동하는지 검증하는 절차를 뜻합니다.
 ### TDD
-소프트웨어 개발 방법론 중의 하나이며, 테스트 주도 개발(test-driven development, TDD)의 약자.
+소프트웨어 개발 방법론 중의 하나이며, 테스트 주도 개발(test-driven development, TDD)의 약자입니다.
 
 ---
 
@@ -12,11 +12,15 @@
 #### 유닛테스트
 ![SoWkIImgAStDuIhEpimhI2nAp5KeBgdCIGMIHPd9O1ckLnlclDumHq7NJk5jQy-RhYLlktPmmLaWuTSRDhpjNyF5vP2QbmBK0G00](https://user-images.githubusercontent.com/35549955/111724610-de46d780-88a8-11eb-839d-2ea7be57472c.png)
 
-개발을 진행하고, 개발된 프로그래밍을 검증하기위한 테스트 코드를 작성합니다. 
+개발을 진행하고, 개발된 프로그래밍을 검증하기위한 테스트 코드를 작성합니다.                                  
 
 #### TDD
 ![SoWkIImgAStDuIhEpimhI2nAp5KeBgdCIGMIHPd9O1ckjwqzRxgMlEtQeQ1hf_1gmvpN6-OeS45fe8Z2wmqRtlQluU9oICrB0Me00000](https://user-images.githubusercontent.com/35549955/111724604-dd15aa80-88a8-11eb-957b-5099309c7db3.png)
 
 개발을 진행하지 않았는데, 테스트 코드를 어떻게 작성할까요?
-<br/>장애가 나는 테스트 코드를 작성하고, 테스트 코드를 통과하는 코드를 개발합니다.
+<br/>장애(fail)가 나는 테스트 코드를 작성하고, 테스트 코드를 통과(pass)하는 코드를 개발합니다.
+<br/>TDD는 곧 유닛테스트의 역할도 해줄 수 있습니다.
+
+----
+
 
