@@ -18,9 +18,6 @@ IT 업계에서는 단위 테스트라고도 하며, 작성된 프로그램에�
 
 개발을 진행하고, 개발된 프로그램을 검증하기위한 테스트 코드를 작성합니다.          
 
-##### 테스트를 통해 우리가 얻을 수 있는 것               
-
-
 #### TDD
 ![SoWkIImgAStDuIhEpimhI2nAp5KeBgdCIGMIHPd9O1ckjwqzRxgMlEtQeQ1hf_1gmvpN6-OeS45fe8Z2wmqRtlQluU9oICrB0Me00000](https://user-images.githubusercontent.com/35549955/111724604-dd15aa80-88a8-11eb-957b-5099309c7db3.png)
 
@@ -37,3 +34,15 @@ TDD에서는 아래와 같이 1~6을 반복하며, 코드를 작성해 나갑니
 6. 테스트 성공을 전제 조건으로 리팩토링
 
 ---
+
+### 테스트를 통해 우리가 얻을 수 있는 것               
+![fPBFIiD04CRl-nHZUxM1vjYAzbNIxBG6ucv8jg98GR2AY8TwY5HeIuJs7gLW3tsYP7q7iyccVq4FvhJCvlVDDzzEAn2MBteNBd6n8q1my9tkkG3g-6WBXpDYsOBxK4dYSHgFvNHOhu0L0FNgKEtwYApfEWmRcwFHvYvj7c2cnaoejjqU5jJwf26Ycbgiwo9eyE5PFitWXa3szGAqh](https://user-images.githubusercontent.com/35549955/111740710-8f109f00-88c8-11eb-8180-994d09e3a8cb.png)
+
+_... a few moments later ...._
+
+![fLBBJi905DtFLrpfUfhG9H3bLqhdKflKcQQT6erX9J54NR2fOG444zcZOSaNqU4VdAcbG3KcnbdTENVEEVSntKIwiKolGX9YNu8K40V-fGGMnEZ9G73YUbB4qDYkflbggkRZPWFS15ZK1CkF4Nax33Ys3g7T4o5hVwCv9Sq1gnUc-CMgef9aF5tkXmWbx-5PFRx17G5zqWGzDq5WU](https://user-images.githubusercontent.com/35549955/111741200-6e951480-88c9-11eb-9897-d70e9f14a203.png)
+
+_... 전쟁의 서막 ..._
+
+---- 
+
