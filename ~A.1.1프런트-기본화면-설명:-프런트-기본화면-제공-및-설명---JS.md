@@ -1,0 +1,4 @@
+## 프런트 기본화면 제공 및 설명 - JS
+
+#### 소스버전
+- https://github.com/hidekuma/gogglekaap/compare/1.23.0...2.0.0
