@@ -1,4 +1,4 @@
-## 플라스크 메서드 처리와 리퀘스트 컨텍스트
+## 플러거블 HTML 레이아웃과 템플릿 렌더링
 
 #### 소스버전
 - https://github.com/hidekuma/gogglekaap/compare/1.4.0...1.5.0 
