@@ -7,10 +7,10 @@
         - virtualenv 
         - Python script 실행방법
     - pip
+    - Docker
 
 ##### Optional
     - HTML, CSS, JS
-    - Docker (설치는 미리 진행해주세요)
 ---- 
 
 #### Flask 기초
