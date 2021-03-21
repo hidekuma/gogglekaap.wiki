@@ -9,3 +9,6 @@
 - [ ] include template
 
 ----
+
+#### 레퍼런스
+- https://flask.palletsprojects.com/en/1.1.x/patterns/flashing/
