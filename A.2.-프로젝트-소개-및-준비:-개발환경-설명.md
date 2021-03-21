@@ -14,7 +14,11 @@ _<출처: [제트브레인](https://www.jetbrains.com/lp/python-developers-surve
 
 ### Python
 python3.8에서만 사용가능한 소스들이 존재하므로, 꼭 버전을 맞춰주세요.
-- version 3.8
+```bash
+python -V                                                                                                                                           
+Python 3.8.6
+```
+
 
 ### Pyenv
 python 버전 관리
