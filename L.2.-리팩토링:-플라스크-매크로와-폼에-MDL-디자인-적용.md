@@ -8,7 +8,7 @@
   - 매크로 작성 및 적용
 
 #### TODO
-- [ ] MDL 라이센스 삽입
+- [ ] MDL 라이센스 삽입 (https://github.com/google/material-design-lite/blob/mdl-1.x/LICENSE)
 - [ ] CSS 코드 제공
 - [ ] CSSVars 적용
 - [ ] 회원가입, 로그인 페이지 MDL 디자인 적용
