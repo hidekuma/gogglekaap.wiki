@@ -2,14 +2,11 @@
 강의는 크게 기초와 프로젝트 강의로 나뉩니다.
 
 #### 미리 알고 있으면 좋은 지식들
-##### Required
     - Python
         - virtualenv 
         - Python script 실행방법
     - pip
     - Docker
-
-##### Optional
     - HTML, CSS, JS
 ---- 
 
