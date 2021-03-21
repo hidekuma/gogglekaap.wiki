@@ -14,11 +14,13 @@
 - [ ] gitignore 세팅 (python, macos, window, flask, sqlite)
 - [ ] flask 설치
 - [ ] 의존성 기록 (requirements.txt 작성)
-- [ ] FLASK_APP, FLASK_ENV 이해 
-- [ ] 디버깅 모드 / 프로덕션 모드 차이 이해
+  - [ ] requirements.txt 기반 삭제, 생성 시뮬
 - [ ] app.py 작성
-- [ ] 앱실행 (OS 별 문서확인)
-- [ ] port, host, debug 인자
+- [ ] flask run
+  - [ ] 앱실행 (OS 별 문서확인)
+  - [ ] FLASK_APP, FLASK_ENV 이해 
+  - [ ] 디버깅 모드 / 프로덕션 모드 차이 이해
+  - [ ] port, host, debug 인자
 
 ----
 
