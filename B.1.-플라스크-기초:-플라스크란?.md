@@ -40,6 +40,6 @@ Flask의 경우, 지원기능이 적은만큼 필요한 기능을 구현해야 �
 #### [Python developers survey 2020](https://www.jetbrains.com/lp/python-developers-survey-2020/)
 ![image](https://user-images.githubusercontent.com/35549955/111418033-46bb7a80-872a-11eb-9446-6c4193e32a57.png)
 
-_<출처: https://www.jetbrains.com/lp/python-developers-survey-2020/>_
+_<출처: [제트브레인](https://www.jetbrains.com/lp/python-developers-survey-2020)>_
 
 ----
