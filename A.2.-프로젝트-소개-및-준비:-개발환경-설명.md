@@ -22,6 +22,13 @@ Python 3.8.6
 
 ### Pyenv
 python 버전 관리
+```bash
+pyenv versions                                                                                                                                       2.7.0
+  system
+  3.7.7
+* 3.7.9 (set by /Users/hidekuma/.pyenv/version)
+  3.8.6
+```
 - [mac](https://github.com/pyenv/pyenv)
 - [window](https://github.com/pyenv-win/pyenv-win)
 
