@@ -16,7 +16,7 @@
 
 #### CSRF란
 CSRF (Cross Site Request Forgery)의 약자로, 사이트간 요청 위조를 뜻합니다.
-<br/>웹의 취약점 중 하나이고, 희생자의 의지와 무관하게 공격자가 의도한 작업이 진행 되게끔 유도하는 해킹방법입니다.
+<br/>희생자의 의지와 무관하게 공격자가 의도한 작업이 진행 되게끔 유도하는 해킹방법입니다.
 
 ![SoWkIImgAStDuU8g038oapCB4lDA5DxENVEcUUwRUHDGHQViUTEzyKtJcZTpjxpjse4YzsRsJeG45nVS00LTEnGvAuNN2-UyshxZpTmTN6ZcWPJ2zLafl5amyTNsFM_cB7ZTtu9g7fe-iD8tRRtOp4Er6cxAcxap580OQFARcGqAhzTiURMbuUtKEGglbwrvsp3ZJTSIaFOt2rhUj2taud98pKi1XX00](https://user-images.githubusercontent.com/35549955/111904192-ea898b00-8a88-11eb-9e4c-243468e81598.png)
 
