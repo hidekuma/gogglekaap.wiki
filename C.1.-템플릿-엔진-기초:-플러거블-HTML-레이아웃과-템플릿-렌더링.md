@@ -7,6 +7,7 @@
 - https://github.com/hidekuma/gogglekaap/compare/1.5.0...1.5.1
 - https://github.com/hidekuma/gogglekaap/compare/1.5.1...1.5.2
 - https://github.com/hidekuma/gogglekaap/compare/1.5.2...1.5.3
+  - 404만들기
 
 #### TODO
 - [ ] index.html
