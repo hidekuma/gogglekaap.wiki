@@ -8,9 +8,10 @@
 - https://github.com/hidekuma/gogglekaap/compare/1.5.2...1.5.3
 
 #### TODO
+- [ ] index.html
+- [ ] layout.html
+- [ ] layout extend
 - [ ] 404 에러 핸들링
-- [ ] layout 작성
-- [ ] extend template
 - [ ] render template
 
 ----
