@@ -46,7 +46,7 @@
     <!-------------------------------//BLOCK TITLE----------------------------------->
 
     <!-------------------------------BLOCK HEAD----------------------------------->
-    {% block head %}
+
       <!--Google Icons-->
       <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons|Material+Icons+Outlined">
       <!--Google Font-->
@@ -61,14 +61,13 @@
       <script src="https://cdnjs.cloudflare.com/ajax/libs/dialog-polyfill/0.5.6/dialog-polyfill.min.js" integrity="sha512-qUIG93zKzcLBVD5RGRbx2PBmbVRu+tJIl+EPLTus0z8I1AMru9sQYdlf6cBacSzYmZVncB9rcc8rYBnazqgrxA==" crossorigin="anonymous"></script>
       <!--MDL JS-->
       <script defer src="https://code.getmdl.io/1.3.0/material.min.js"></script>
-    {% endblock %}
+
     <!-------------------------------//BLOCK HEAD----------------------------------->
     </head>
 
     <body>
       <!-------------------------------BLOCK BODY----------------------------------->
-      {% block body %}
-      {% endblock %}
+
       <!-------------------------------//BLOCK BODY----------------------------------->
     </body>
 </html>
