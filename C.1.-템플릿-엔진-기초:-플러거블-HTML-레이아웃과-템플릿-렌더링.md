@@ -72,7 +72,10 @@
     </body>
 </html>
 ```
-
+- [Google font](https://fonts.google.com/)
+- [Material design lite](https://getmdl.io/)
+- [Material icon](https://material.io/resources/icons/?style=baseline)
+- [jQuery 3.5.1](https://jquery.com/)
 ----
 
 #### 레퍼런스
