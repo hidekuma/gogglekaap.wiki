@@ -17,5 +17,6 @@
 
 #### 레퍼런스
 - https://flask.palletsprojects.com/en/1.1.x/quickstart/#accessing-request-data
+- https://flask.palletsprojects.com/en/1.1.x/api/#flask.Request
 - https://httpie.io/docs
 ----
