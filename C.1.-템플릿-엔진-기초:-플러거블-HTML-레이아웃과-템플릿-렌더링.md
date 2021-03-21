@@ -16,6 +16,7 @@
 - [ ] index.html
 - [ ] layout.html
 - [ ] layout extend
+- [ ] head - super()
 - [ ] 404 에러 핸들링
 - [ ] render template
 
