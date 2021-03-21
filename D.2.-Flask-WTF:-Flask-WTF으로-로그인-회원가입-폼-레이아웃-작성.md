@@ -15,6 +15,7 @@
 
 #### 레퍼런스
 - https://wtforms.readthedocs.io/en/2.3.x/
+- https://wtforms.readthedocs.io/en/2.3.x/fields/#field-definitions
 - https://flask.palletsprojects.com/en/1.1.x/patterns/wtforms/
 
 ----
