@@ -8,11 +8,11 @@
 ```python
 import b
 
-def print_ab():
+def print_a():
     print('a: print_a')
     return b.print_b()
 
-print_ab()
+print_a()
 ```
 ```python
 import a
