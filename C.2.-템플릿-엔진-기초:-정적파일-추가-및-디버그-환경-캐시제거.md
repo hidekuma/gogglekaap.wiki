@@ -10,3 +10,8 @@
 - [ ] url_for를 통한 정적파일 서빙
 
 ----
+
+#### 레퍼런스
+- https://flask.palletsprojects.com/en/1.1.x/config/
+
+----
