@@ -10,7 +10,7 @@
 - [ ] FLASK_APP, FLASK_ENV 이해 
 - [ ] 디버깅 모드 / 프로덕션 모드 차이 이해
 - [ ] app.py 작성
-- [ ] Hello world 표시
+- [ ] 앱실행 (OS 별 문서확인)
 - [ ] port, host, debug 인자
 
 ----
