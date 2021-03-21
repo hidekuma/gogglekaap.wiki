@@ -40,7 +40,5 @@ CSRF방어가 필요한 요청(=쓰기/변경이 가능한 엔드포인트 및 �
 
 #### 레퍼런스
 - https://flask-wtf.readthedocs.io/en/stable/csrf.html#javascript-requests
-- https://wtforms.readthedocs.io/en/2.3.x/
-- https://flask.palletsprojects.com/en/1.1.x/patterns/wtforms/
 
 ----
