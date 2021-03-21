@@ -23,7 +23,6 @@ def print_b():
 def print_c():
     print('b: print_c')
     return a.print_a()
-)
 ```
 - [ ] create_app 작성 및 이해 (팩토리 패턴)
 - [ ] test.py로 확인해보기
