@@ -4,7 +4,7 @@
 - https://github.com/hidekuma/gogglekaap/compare/0.0.0...1.0.0
 
 #### TODO
-- [ ] FLASK_APP, FLASK_ENV 이해
+- [ ] FLASK_APP, FLASK_ENV 이해 
 - [ ] 디버깅 모드 / 프로덕션 모드 차이 이해
 - [ ] gitignore 세팅 (python, macos, window, flask, sqlite)
 - [ ] flask 설치
