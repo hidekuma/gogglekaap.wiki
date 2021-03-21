@@ -3,6 +3,13 @@
 #### 소스버전
 - https://github.com/hidekuma/gogglekaap/compare/0.0.0...1.0.0
 
+```bash
+ * Environment: production
+   WARNING: This is a development server. Do not use it in a production deployment.
+   Use a production WSGI server instead.
+ * Debug mode: off
+```
+
 #### TODO
 - [ ] gitignore 세팅 (python, macos, window, flask, sqlite)
 - [ ] flask 설치
