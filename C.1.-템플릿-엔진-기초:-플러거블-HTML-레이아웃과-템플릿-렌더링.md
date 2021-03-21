@@ -9,6 +9,7 @@
 
 #### TODO
 - [ ] index.html
+- [ ] MDL 라이센스 삽입 (https://github.com/google/material-design-lite/blob/mdl-1.x/LICENSE)
 - [ ] layout.html
 - [ ] layout extend
 - [ ] 404 에러 핸들링
