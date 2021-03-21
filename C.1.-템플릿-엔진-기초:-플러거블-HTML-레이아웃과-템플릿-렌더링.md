@@ -5,6 +5,7 @@
   - 불필요한 테스트 코드 주석처리
 - https://github.com/hidekuma/gogglekaap/compare/1.4.1...1.5.0
 - https://github.com/hidekuma/gogglekaap/compare/1.5.0...1.5.1
+  - layout 확장
 - https://github.com/hidekuma/gogglekaap/compare/1.5.1...1.5.2
   - 인덴트 맞추기
 - https://github.com/hidekuma/gogglekaap/compare/1.5.2...1.5.3
