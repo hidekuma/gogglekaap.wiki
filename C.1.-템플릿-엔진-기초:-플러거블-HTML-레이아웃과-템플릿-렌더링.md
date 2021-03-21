@@ -3,7 +3,9 @@
 #### 소스버전
 - https://github.com/hidekuma/gogglekaap/compare/1.4.0...1.4.1 
   - 불필요한 테스트 코드 주석처리
-- https://github.com/hidekuma/gogglekaap/compare/1.5.0...1.5.3 
+- https://github.com/hidekuma/gogglekaap/compare/1.5.0...1.5.1
+- https://github.com/hidekuma/gogglekaap/compare/1.5.1...1.5.2
+- https://github.com/hidekuma/gogglekaap/compare/1.5.2...1.5.3
 
 #### TODO
 - [ ] 404 에러 핸들링
