@@ -7,6 +7,15 @@
 - https://github.com/hidekuma/gogglekaap/compare/1.5.1...1.5.2
 - https://github.com/hidekuma/gogglekaap/compare/1.5.2...1.5.3
 
+#### TODO
+- [ ] index.html
+- [ ] layout.html
+- [ ] layout extend
+- [ ] 404 에러 핸들링
+- [ ] render template
+
+----
+
 #### index.html
 ```html
 <!DOCTYPE html>
@@ -64,13 +73,6 @@
     </body>
 </html>
 ```
-
-#### TODO
-- [ ] index.html
-- [ ] layout.html
-- [ ] layout extend
-- [ ] 404 에러 핸들링
-- [ ] render template
 
 ----
 
