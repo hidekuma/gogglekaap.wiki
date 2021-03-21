@@ -9,6 +9,7 @@
 - [ ] 디버깅 모드에서 캐시 제거
 - [ ] url_for를 통한 정적파일 서빙
 - [ ] style.css 파일만 생성
+- [ ] flask routes
 
 ----
 
