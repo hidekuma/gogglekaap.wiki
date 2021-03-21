@@ -7,6 +7,8 @@
 - [ ] 순환족송성 장애
 - [ ] create_app 작성 및 이해 (팩토리 패턴)
 - [ ] test.py로 확인해보기
+- [ ] flask routes
+- [ ] flask shell -> os.environ
 
 ----
 
