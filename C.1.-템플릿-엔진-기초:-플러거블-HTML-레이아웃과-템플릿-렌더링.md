@@ -43,11 +43,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no, maximum-scale=1" />
 
     <!-------------------------------BLOCK TITLE----------------------------------->
+    <!--TODO: 페이지별 타이틀 넣어주기-->
     <title>Kaap</title>
     <!-------------------------------//BLOCK TITLE----------------------------------->
 
     <!-------------------------------BLOCK HEAD----------------------------------->
-
+    <!--TODO: 플러거블 만들기1-->
       <!--Google Icons-->
       <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons|Material+Icons+Outlined">
       <!--Google Font-->
@@ -62,13 +63,12 @@
       <script src="https://cdnjs.cloudflare.com/ajax/libs/dialog-polyfill/0.5.6/dialog-polyfill.min.js" integrity="sha512-qUIG93zKzcLBVD5RGRbx2PBmbVRu+tJIl+EPLTus0z8I1AMru9sQYdlf6cBacSzYmZVncB9rcc8rYBnazqgrxA==" crossorigin="anonymous"></script>
       <!--MDL JS-->
       <script defer src="https://code.getmdl.io/1.3.0/material.min.js"></script>
-
     <!-------------------------------//BLOCK HEAD----------------------------------->
     </head>
 
     <body>
       <!-------------------------------BLOCK BODY----------------------------------->
-
+      <!--TODO: 플러거블 만들기2-->
       <!-------------------------------//BLOCK BODY----------------------------------->
     </body>
 </html>
