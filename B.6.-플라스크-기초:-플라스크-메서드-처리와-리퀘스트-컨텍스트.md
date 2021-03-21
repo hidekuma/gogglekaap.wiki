@@ -4,10 +4,9 @@
 - https://github.com/hidekuma/gogglekaap/compare/1.3.0...1.4.0
 
 #### TODO
-- [ ] request.args
-- [ ] request.form
-- [ ] request.json
-
+- [ ] POST, form데이터조회
+- [ ] GET, 쿼리파라미터 조회
+- [ ] JSON 데이터조회
 ----
 
 #### 리퀘스트 컨텍스트
