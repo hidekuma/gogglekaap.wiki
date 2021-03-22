@@ -4,7 +4,7 @@
 - https://github.com/hidekuma/gogglekaap/compare/1.10.0...1.11.0
 
 #### TODO
-- [ ] flask config 세션 쿠키 네임 정의
+- [ ] flask config 세션 쿠키 네임 정의 (SESSION_COOKIE_NAME)
 - [ ] 데이터 클래스로 유저 모델 만들기
 - [ ] 메모리로 기능재현
 - [ ] index.html에 유저 아이디 노출
