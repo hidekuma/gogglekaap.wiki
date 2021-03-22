@@ -126,7 +126,6 @@ cssVars({});
 
 {%- endblock %}
 ```
-- [ ] _mdlforms를 통해 MDL 폼 필드 작성 자동화하기
 - [ ] _error.html에 디자인 적용
 ```
 <div class="mdl-cell mdl-cell--4-col"></div>
@@ -144,4 +143,5 @@ cssVars({});
 </div>
 <div class="mdl-cell mdl-cell--4-col"></div>
 ```
+- [ ] _mdlforms를 통해 MDL 폼 필드 작성 자동화하기
 ----
