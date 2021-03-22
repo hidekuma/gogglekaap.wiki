@@ -101,7 +101,6 @@
                         <span id="logoTitle" class="mdl-card__title-text">
                             <a href="/">Kaap</a>: Sign Up
                         </span>
-                        {#<h3 class="mdl-card__title-text">Sign up</h3>#}
                     </div>
                     <div class="mdl-card__supporting-text">
                         <!--TODO: Macro 만들기-->
