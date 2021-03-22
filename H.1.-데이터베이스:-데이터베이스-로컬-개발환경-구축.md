@@ -22,7 +22,7 @@ You need to specify one of MYSQL_ROOT_PASSWORD, MYSQL_ALLOW_EMPTY_PASSWORD and M
 
 ##### 2) 패스워드 설정과 함께 mysql 5.7로 런해보기
 ```bash
-docker run --rm --name testdb -e MYSQL_ROOT_PASSWORD=password mysql:5.7
+docker run --rm -d --name testdb -e MYSQL_ROOT_PASSWORD=password mysql:5.7
 docker exec -it testdb bash
 ...
 root@xxxx: mysql -u root -p 
