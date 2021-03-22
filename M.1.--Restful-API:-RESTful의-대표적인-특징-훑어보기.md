@@ -125,5 +125,6 @@ http://test.com/api/backenddevelopers/1 (0)
 
 #### 레퍼런스
 - https://williamdurand.fr/2014/02/14/please-do-not-patch-like-an-idiot/
+- https://restfulapi.net/http-methods/
 
 ----
