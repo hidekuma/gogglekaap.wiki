@@ -1,6 +1,8 @@
 ## 회원가입 및 로그인 리펙토링, 데이터베이스 적재 처리
 
 #### 소스버전
+- https://github.com/hidekuma/gogglekaap/compare/1.14.0...1.15.1
+----
 - https://github.com/hidekuma/gogglekaap/compare/1.14.0...1.15.0
   - 메모리 기반 -> 데이터베이스 기반
 - https://github.com/hidekuma/gogglekaap/compare/1.15.0...1.15.1
