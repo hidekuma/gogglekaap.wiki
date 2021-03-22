@@ -7,12 +7,14 @@
 - [ ] ORM 이란?
 - [ ] flask config 설정
 - [ ] pip install flask-migrate (flask-sqlalchemy는 내포되어있음)
-- [ ] Migrate 설정
 - [ ] SQlAlchemy 설정
+- [ ] Migrate 설정
 - [ ] requirements.txt 반영
 - [ ] flask db init
-- [ ] pymysql 설치
 - [ ] migrations 폴더 확인
+- [ ] ModuleNotFoundError: No module named 'MySQLdb'
+- [ ] pymysql 설치, 컨픽 설정
+- [ ] requirements.txt 재반영
 
 ---- 
 
