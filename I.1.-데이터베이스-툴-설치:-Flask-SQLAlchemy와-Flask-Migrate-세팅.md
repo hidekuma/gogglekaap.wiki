@@ -9,9 +9,9 @@
 - [ ] SQlAlchemy 설정
 - [ ] Migrate 설정
 - [ ] requirements.txt 반영
-- [ ] flask db init
+- [ ] flask db init, alembic_version 테이블 확인 (FLASK_APP설정 되어있어야합니다)
 - [ ] migrations 폴더 확인
-- [ ] ModuleNotFoundError: No module named 'MySQLdb'
+- [ ] flask db current, ModuleNotFoundError: No module named 'MySQLdb'
 - [ ] pymysql 설치, 컨픽 설정
 - [ ] requirements.txt 재반영
 
