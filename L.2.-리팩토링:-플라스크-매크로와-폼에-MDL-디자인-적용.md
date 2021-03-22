@@ -11,6 +11,14 @@
 - [ ] MDL 라이센스 삽입 (https://github.com/google/material-design-lite/blob/mdl-1.x/LICENSE)
 - [ ] CSS 코드 제공 (https://raw.githubusercontent.com/hidekuma/gogglekaap/main/gogglekaap/static/css/style.css)
 - [ ] CSSVars 적용
+```
+<!--CSS Vars JS-->
+<script src="https://cdn.jsdelivr.net/npm/css-vars-ponyfill@2"></script>
+
+# style.js
+/*CSS*/
+cssVars({});
+```
 - [ ] 회원가입, 로그인 페이지 MDL 디자인 적용
 - [ ] _mdlforms를 통해 MDL 폼 필드 작성 자동화하기
 - [ ] _error.html에 디자인 적용
