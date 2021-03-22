@@ -144,13 +144,13 @@
 ```
 - [ ] _mdlforms를 통해 MDL 폼 필드 작성 자동화하기 (from import, macro)
   - width 100%
-- [ ] indent filter 8
+- [ ] indent filter
 ```
 {% filter indent(width=8) -%}
 {% include "_errors.html" %}
 {%- endfilter %}
 ```
-- [ ] indent 24
+- [ ] indent
 ```
 {{ render_text_field() | indent(24) }}
 ```
