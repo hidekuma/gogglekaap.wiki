@@ -18,8 +18,10 @@
 ----
 
 #### ORM이란?
-ORM은 Object Relational Mapping 즉, 객체-관계 매핑의 줄임말이다.
-<br/>객체 관계 매핑은 데이터베이스와 객체 지향 프로그래밍 언어 간의 호환되지 않는 데이터를 변환하는 프로그래밍 기법이다.
+ORM은 Object Relational Mapping 즉, 객체-관계 매핑의 줄임말이며,
+<br/>객체 관계 매핑은 데이터베이스와 객체 지향 프로그래밍 언어 간의 호환되지 않는 데이터를 변환하는 프로그래밍 기법입니다.
+![AqWiAibCpYn8p2jH2AWioSZFuof04l8FybLGpibCpoXnBqfDHPKB3lJX0idRwEhQWJXMRrjxtipTydh758MtKxUyQPdB1J4GeW2eqahXrOQvRpPjWKe30000](https://user-images.githubusercontent.com/35549955/111947741-63d4bc80-8b21-11eb-88b7-de49443bab7b.png)
+
 
 ----
 
