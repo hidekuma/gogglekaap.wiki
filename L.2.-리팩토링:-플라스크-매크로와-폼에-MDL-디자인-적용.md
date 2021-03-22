@@ -16,3 +16,7 @@
 - [ ] _error.html에 디자인 적용
 
 ----
+
+#### 프런트 코드제공
+- https://raw.githubusercontent.com/hidekuma/gogglekaap/main/gogglekaap/static/css/style.css
+- https://raw.githubusercontent.com/hidekuma/gogglekaap/main/gogglekaap/templates/LICENSE.txt
