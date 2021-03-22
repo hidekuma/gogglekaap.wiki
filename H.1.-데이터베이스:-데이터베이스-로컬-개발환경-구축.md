@@ -13,7 +13,7 @@
 #### MySQL with Docker
 ##### 1) 그냥 mysql 5.7로 런해보기
 ```bash
-docker run --rm -d --name testdb mysql:5.7
+docker run --rm --name testdb mysql:5.7
 ...
 [ERROR] [Entrypoint]: Database is uninitialized and password option is not specified
 You need to specify one of MYSQL_ROOT_PASSWORD, MYSQL_ALLOW_EMPTY_PASSWORD and MYSQL_RANDOM_ROOT_PASSWORD
