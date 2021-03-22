@@ -10,5 +10,6 @@
 - [ ] flask db current
 - [ ] flask db history
 - [ ] flask db downgrade
+- [ ] alembic_version
 
 ----
