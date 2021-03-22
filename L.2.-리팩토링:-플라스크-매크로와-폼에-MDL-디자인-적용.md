@@ -145,6 +145,7 @@
 - [ ] _mdlforms를 통해 MDL 폼 필드 작성 자동화하기
 - [ ] indent filter 8
 - [ ] indent 24
+- [ ] auto complete off
 
 ----
 
