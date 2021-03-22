@@ -6,6 +6,9 @@
 #### TODO
 - [ ] 유저 모델 생성
 - [ ] auth_route에 유저 임포트
-- [ ] 데이터베이스 마이그레이션 및 업그레이드
+- [ ] flask db upgrade
+- [ ] flask db current
+- [ ] flask db history
+- [ ] flask db downgrade
 
 ----
