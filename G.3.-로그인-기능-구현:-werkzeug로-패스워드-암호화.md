@@ -21,5 +21,7 @@
 
 ---- 
 
-#### 레퍼런스
+#### 비슷한 종류의 라이브러리
 - https://flask-bcrypt.readthedocs.io/en/latest/
+
+----
