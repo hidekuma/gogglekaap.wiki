@@ -118,7 +118,7 @@ mysql> alter table '테이블명' convert to character set utf8;
 
 #### 최종 커맨드
 ```bash
-docker run --rm -d --name gk-db \
+docker run --rm -d --name testdb \
 -p 3306:3306 \
 -e MYSQL_DATABASE=gogglekaap \
 -e MYSQL_ROOT_PASSWORD=password \
@@ -129,7 +129,7 @@ mysql:5.7 \
 
 ##### 해석
 ```bash
-docker run --rm -d --name gk-db \ # 도커를 실행(run)할건데 컨테이너 정지 시, 컨테이너를 삭제(--rm)하고 백그라운드(-d)로 띄우고 컨테이너명(--name)은 gk-db이다.
+docker run --rm -d --name testdb \ # 도커를 실행(run)할건데 컨테이너 정지 시, 컨테이너를 삭제(--rm)하고 백그라운드(-d)로 띄우고 컨테이너명(--name)은 testdb이다.
 -p 3306:3306 \ # 포트는 3306을 사용할 것이고, 외부에 3306 포트로 오픈할것이다.
 -e MYSQL_DATABASE=gogglekaap \ # 기본적으로 googlekaap이라는 MySQL 데이터베이스를 생성할 것이고,
 -e MYSQL_ROOT_PASSWORD=password \ # root 유저의 패스워드는 password로 설정하고,
