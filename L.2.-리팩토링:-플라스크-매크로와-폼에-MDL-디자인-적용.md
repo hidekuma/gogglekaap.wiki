@@ -20,6 +20,112 @@
 cssVars({});
 ```
 - [ ] 회원가입, 로그인 페이지 MDL 디자인 적용
+ - login.html
+```
+{% extends "/layout.html" %}
+<form method="POST" action="{{ url_for('auth.login') }}">	
+    {{ form.csrf_token }}	{% block title -%}
+    {{ form.user_id.label }} {{ form.user_id(minlength=4, maxlength=20) }}	    Login
+    {{ form.password.label }} {{ form.password(maxlength=20) }}	{%- endblock %}
+    {{ form.errors }}	
+    <input type="submit" value="Go">	{% block body -%}
+</form>	    <div class="mdl-grid">
+        {% include "_errors.html" %}
+        <div class="mdl-cell mdl-cell--4-col"></div>
+        <div class="mdl-cell mdl-cell--4-col">
+            <div class="mdl-card-wide mdl-card mdl-shadow--2dp">
+                <form method="POST" action="{{ url_for('auth.login') }}">
+                    {{ form.csrf_token }}
+                    <div class="mdl-card__title">
+                        <div id="logo">
+                            <span class="material-icons">
+                                article
+                            </span>
+                        </div>
+                        <span id="logoTitle" class="mdl-card__title-text">
+                            <a href="/">Kaap</a>: Login
+                        </span>
+                    </div>
+                    <div class="mdl-card__supporting-text">
+                        <!--TODO: Macro 만들기-->
+                        {{ form.user_id.label }} {{ form.user_id(minlength=4, maxlength=20) }}
+                        {{ form.password.label }} {{ form.password(maxlength=20) }}
+                    </div>
+
+                    <div class="mdl-card__actions mdl-card--border">
+                        <div class="mdl-grid">
+                            <button class="mdl-cell mdl-cell--12-col mdl-button mdl-button--raised mdl-button--colored mdl-js-button mdl-js-ripple-effect mdl-color-text--white">
+                                Login
+                            </button>
+                        </div>
+
+                        <div class="mdl-grid">
+                            <div class="mdl-cell mdl-cell--12-col">
+                                <a href="{{ url_for('auth.register') }}">회원가입</a>
+                                <a href="{{ url_for('base.index') }}" style="float: right">홈</a>
+                            </div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+        <div class="mdl-cell mdl-cell--4-col"></div>
+    </div>
+{%- endblock %}
+```
+  - register.html
+```
+{% extends "/layout.html" %}
+
+{% block title -%}
+    Register
+{%- endblock %}
+
+{% block body -%}
+    <div class="mdl-grid">
+        {% include "_errors.html" %}
+        <div class="mdl-cell mdl-cell--4-col"></div>
+        <div class="mdl-cell mdl-cell--4-col">
+            <form method="POST" action="{{ url_for('auth.register') }}">
+                {{ form.csrf_token }}
+                <div class="mdl-card-wide mdl-card mdl-shadow--2dp">
+                    <div class="mdl-card__title">
+                        <a href="javascript:window:history.back();" class="mdl-button mdl-js-button mdl-js-ripple-effect mdl-button--icon">
+                            <i class="material-icons">arrow_back</i>
+                        </a>
+                        <div id="logo">
+                            <span class="material-icons">
+                                article
+                            </span>
+                        </div>
+                        <span id="logoTitle" class="mdl-card__title-text">
+                            <a href="/">Kaap</a>: Sign Up
+                        </span>
+                        {#<h3 class="mdl-card__title-text">Sign up</h3>#}
+                    </div>
+                    <div class="mdl-card__supporting-text">
+                        <!--TODO: Macro 만들기-->
+                        {{ form.user_id.label }} {{ form.user_id(minlength=4, maxlength=20) }}
+                        {{ form.user_name.label }} {{ form.user_name(minlength=4, maxlength=20) }}
+                        {{ form.password.label }} {{ form.password(maxlength=20) }}
+                        {{ form.repassword.label }} {{ form.repassword(maxlength=20) }}
+                    </div>
+
+                    <div class="mdl-card__actions mdl-card--border">
+                        <div class="mdl-grid">
+                            <button class="mdl-cell mdl-cell--12-col mdl-button mdl-button--raised mdl-button--colored mdl-js-button mdl-js-ripple-effect mdl-color-text--white">
+                                Sign up
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </form>
+        </div>
+        <div class="mdl-cell mdl-cell--4-col"></div>
+    </div>
+
+{%- endblock %}
+```
 - [ ] _mdlforms를 통해 MDL 폼 필드 작성 자동화하기
 - [ ] _error.html에 디자인 적용
 
