@@ -143,7 +143,8 @@
 <div class="mdl-cell mdl-cell--4-col"></div>
 ```
 - [ ] _mdlforms를 통해 MDL 폼 필드 작성 자동화하기
-- [ ] indent filter
+- [ ] indent filter 8
+- [ ] indent 24
 
 ----
 
