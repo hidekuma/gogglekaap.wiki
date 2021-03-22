@@ -142,7 +142,7 @@
 </div>
 <div class="mdl-cell mdl-cell--4-col"></div>
 ```
-- [ ] _mdlforms를 통해 MDL 폼 필드 작성 자동화하기
+- [ ] _mdlforms를 통해 MDL 폼 필드 작성 자동화하기 (from import, block macro)
 - [ ] indent filter 8
 ```
 {% filter indent(width=8) -%}
@@ -151,7 +151,7 @@
 ```
 - [ ] indent 24
 ```
-{{ render() | indent(24) }}
+{{ render_text_field() | indent(24) }}
 ```
 - [ ] auto complete off
 
