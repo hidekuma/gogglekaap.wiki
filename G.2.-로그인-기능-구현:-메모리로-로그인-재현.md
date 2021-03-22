@@ -10,3 +10,8 @@
 - [ ] index.html에 유저 아이디 노출
 
 ----
+
+#### 레퍼런스
+- https://flask.palletsprojects.com/en/1.1.x/config/#SESSION_COOKIE_NAME
+
+----
