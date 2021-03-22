@@ -15,9 +15,9 @@
 <!--CSS Vars JS-->
 <script src="https://cdn.jsdelivr.net/npm/css-vars-ponyfill@2"></script>
 
-# style.js
-/*CSS*/
-cssVars({});
+<script charset="utf-8">
+ cssVars({});
+</script>
 ```
 - [ ] 회원가입, 로그인 페이지 MDL 디자인 적용
  - login.html
