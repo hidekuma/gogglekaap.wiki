@@ -128,5 +128,20 @@ cssVars({});
 ```
 - [ ] _mdlforms를 통해 MDL 폼 필드 작성 자동화하기
 - [ ] _error.html에 디자인 적용
-
+```
+<div class="mdl-cell mdl-cell--4-col"></div>
+<div id="errors" class="mdl-cell mdl-cell--4-col">
+  <ul class="mdl-list">
+    {%- for message in get_flashed_messages() -%}
+      <li class="mdl-list__item">
+        <span class="mdl-list__item-primary-content">
+          <i class="material-icons mdl-list__item-icon">info</i>
+          {{ message }}
+        </span>
+      </li>
+    {%- endfor -%}
+  </ul>
+</div>
+<div class="mdl-cell mdl-cell--4-col"></div>
+```
 ----
