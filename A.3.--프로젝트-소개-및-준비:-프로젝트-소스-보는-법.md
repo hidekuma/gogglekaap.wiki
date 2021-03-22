@@ -20,6 +20,7 @@
 - `3.x.x` = 이후 추가적으로 갱신되는 소스
 
 ##### 버전으로 브랜치 강제 전환
+변경점을 전부 초기화하므로, 사용에 주의
 ```bash
 git clone https://github.com/hidekuma/gogglekaap.git
 git reset --hard 0.0.0
