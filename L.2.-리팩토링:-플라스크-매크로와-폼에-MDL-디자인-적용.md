@@ -144,4 +144,9 @@ cssVars({});
 <div class="mdl-cell mdl-cell--4-col"></div>
 ```
 - [ ] _mdlforms를 통해 MDL 폼 필드 작성 자동화하기
+
 ----
+
+#### 레퍼런스
+- https://getmdl.io/components/index.html#lists-section
+- https://getmdl.io/components/index.html#cards-section
