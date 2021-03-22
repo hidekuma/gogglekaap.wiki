@@ -23,13 +23,13 @@
  - login.html
 ```
 {% extends "/layout.html" %}
-<form method="POST" action="{{ url_for('auth.login') }}">	
-    {{ form.csrf_token }}	{% block title -%}
-    {{ form.user_id.label }} {{ form.user_id(minlength=4, maxlength=20) }}	    Login
-    {{ form.password.label }} {{ form.password(maxlength=20) }}	{%- endblock %}
-    {{ form.errors }}	
-    <input type="submit" value="Go">	{% block body -%}
-</form>	    <div class="mdl-grid">
+
+{% block title -%}
+    Login
+{%- endblock %}
+
+{% block body -%}
+    <div class="mdl-grid">
         {% include "_errors.html" %}
         <div class="mdl-cell mdl-cell--4-col"></div>
         <div class="mdl-cell mdl-cell--4-col">
