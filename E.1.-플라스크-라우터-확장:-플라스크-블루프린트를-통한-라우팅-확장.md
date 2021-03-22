@@ -1,7 +1,7 @@
 ## 플라스크 블루프린트를 통한 라우팅 확장
 
 #### 소스버전
-- - https://github.com/hidekuma/gogglekaap/compare/1.8.0...1.9.1
+- https://github.com/hidekuma/gogglekaap/compare/1.8.0...1.9.1
 ----
 - https://github.com/hidekuma/gogglekaap/compare/1.8.0...1.9.0
   - base 라우터
