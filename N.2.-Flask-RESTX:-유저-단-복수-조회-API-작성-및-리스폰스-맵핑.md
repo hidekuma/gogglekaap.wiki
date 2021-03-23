@@ -11,3 +11,8 @@
 - [ ] SWAGGER_UI_DOC_EXPANSION
 
 ----
+
+#### 레퍼런스
+- https://flask-restx.readthedocs.io/en/latest/configuration.html
+
+----
