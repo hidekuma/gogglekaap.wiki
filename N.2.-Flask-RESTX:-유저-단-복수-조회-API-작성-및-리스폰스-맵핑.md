@@ -5,8 +5,7 @@
 
 #### TODO
 - [ ] 유저 API 네임스페이스 정의
-- [ ] 유저 네임스페이스 모델 정의
-- [ ] 유저 라우트 정의
+- [ ] 유저 네임스페이스 정의
 - [ ] 단/복수 API 작성
 - [ ] SWAGGER_UI_DOC_EXPANSION
 - [ ] skip_none
