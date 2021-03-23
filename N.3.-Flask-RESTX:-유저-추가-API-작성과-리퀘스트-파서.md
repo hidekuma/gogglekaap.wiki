@@ -6,7 +6,7 @@
 #### TODO
 - [ ] 추가시, WTF 장애
   - [ ] 개발환경에서 WTF_CSRF_ENABLED 설정
-  - Front 작업할때, 같이 해결하겠습니다
+  - TODO: Front 작업할때, 같이 해결
 - [ ] 유저 생성 API 작성
 
 ----
