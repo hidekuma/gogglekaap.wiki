@@ -8,7 +8,7 @@
 - [ ] 유저 네임스페이스 정의
 - [ ] 단/복수 API 작성
 - [ ] SWAGGER_UI_DOC_EXPANSION
-- [ ] skip_none
+- [ ] marshal_with, skip_none
 
 ----
 
