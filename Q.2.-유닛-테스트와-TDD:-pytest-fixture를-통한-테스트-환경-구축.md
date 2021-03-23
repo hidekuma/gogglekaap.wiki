@@ -14,6 +14,10 @@
 #### 플라스크 테스트 
 - https://flask.palletsprojects.com/en/1.1.x/testing
 
+#### 테스트 항목 선별기준
+- test_*.py
+- def test_*()
+
 ----
 
 #### 레퍼런스
