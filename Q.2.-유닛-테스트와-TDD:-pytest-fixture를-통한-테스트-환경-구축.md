@@ -5,6 +5,7 @@
 
 #### TODO
 - [ ] pytest 설치, 문서 참고(https://flask.palletsprojects.com/en/1.1.x/testing)
+- [ ] pytest 작동원리
 - [ ] 테스트용 config 작성
 - [ ] test_route 작성
 - [ ] requirements.txt 반영
