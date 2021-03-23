@@ -8,5 +8,6 @@
   - [ ] 개발환경에서 WTF_CSRF_ENABLED 설정
   - TODO: Front 작업할때, 같이 해결
 - [ ] 유저 생성 API 작성
+- [ ] 로그인 해보기
 
 ----
