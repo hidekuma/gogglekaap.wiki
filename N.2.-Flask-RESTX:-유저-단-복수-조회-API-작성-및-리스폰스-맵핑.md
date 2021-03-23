@@ -9,11 +9,13 @@
 - [ ] 유저 라우트 정의
 - [ ] 단/복수 API 작성
 - [ ] SWAGGER_UI_DOC_EXPANSION
+- [ ] skip_none
 
 ----
 
 #### 레퍼런스
 - https://flask-restx.readthedocs.io/en/latest/configuration.html
 - https://flask-restx.readthedocs.io/en/latest/marshalling.html
+- https://flask-restx.readthedocs.io/en/latest/marshalling.html#skip-fields-which-value-is-none
 
 ----
