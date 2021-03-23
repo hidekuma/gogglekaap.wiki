@@ -17,5 +17,6 @@
 - https://flask-restx.readthedocs.io/en/latest/configuration.html
 - https://flask-restx.readthedocs.io/en/latest/marshalling.html
 - https://flask-restx.readthedocs.io/en/latest/marshalling.html#skip-fields-which-value-is-none
+- https://flask-restx.readthedocs.io/en/latest/api.html
 
 ----
