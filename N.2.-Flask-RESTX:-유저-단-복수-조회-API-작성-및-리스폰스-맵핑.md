@@ -14,5 +14,6 @@
 
 #### 레퍼런스
 - https://flask-restx.readthedocs.io/en/latest/configuration.html
+- https://flask-restx.readthedocs.io/en/latest/marshalling.html
 
 ----
