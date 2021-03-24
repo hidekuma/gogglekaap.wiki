@@ -11,9 +11,6 @@
 #### 세부 소스 내용
 - 신규생성
   - https://github.com/hidekuma/gogglekaap/blob/2.0.0/gogglekaap/templates/_modal_edit.html
-  - https://github.com/hidekuma/gogglekaap/blob/2.0.0/gogglekaap/static/js/ajax.js
-  - https://github.com/hidekuma/gogglekaap/blob/2.0.0/gogglekaap/static/js/index.js
-  - https://github.com/hidekuma/gogglekaap/blob/2.0.0/gogglekaap/static/js/style.js
 - 변경
   - index.html
     - https://github.com/hidekuma/gogglekaap/compare/1.23.0...2.0.0#diff-c5074b48385a5675a17fe65e540b236b307e8395fc98effb3cb8dd417f7ffa39
@@ -24,7 +21,5 @@
 
 #### 레퍼런스
 - [Material design lite](https://getmdl.io/)
-- [jQuery 3.5.1](https://jquery.com/)
-- [Masonry](https://masonry.desandro.com/)
 
 ----
