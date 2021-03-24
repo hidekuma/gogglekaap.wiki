@@ -1,1 +1,8 @@
 ## 메모 기본 테스트 케이스 작성
+
+#### 소스버전
+- https://github.com/hidekuma/gogglekaap/compare/2.3.0...2.4.0
+
+#### TODO
+- [ ] 
+----
