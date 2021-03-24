@@ -21,5 +21,7 @@
 
 #### 레퍼런스
 - [Material design lite](https://getmdl.io/)
+  - https://getmdl.io/components/index.html#cards-section
+  - https://getmdl.io/components/index.html#dialog-section
 
 ----
