@@ -3,6 +3,13 @@
 #### 소스버전
 - https://github.com/hidekuma/gogglekaap/compare/1.23.0...2.0.0
 
+#### 소스제공
+- https://github.com/hidekuma/gogglekaap/tree/2.0.0
+
+#### TODO
+- [ ] MDL 컴포넌트 핸들러
+- [ ] Masonry 레이아웃 리로드 (이미지)
+
 ----
 
 #### 세부 소스 내용
