@@ -16,6 +16,7 @@
 #### 레퍼런스
 - [Material design lite](https://getmdl.io/)
 - [jQuery 3.5.1](https://jquery.com/)
+- [jQuery ajax] (https://api.jquery.com/jquery.ajax/)
 - [Masonry](https://masonry.desandro.com/)
 - [Masonry Image](https://imagesloaded.desandro.com/)
 ----
