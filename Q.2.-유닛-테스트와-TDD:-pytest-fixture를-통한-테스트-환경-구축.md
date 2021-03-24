@@ -9,7 +9,6 @@
 - [ ] 테스트용 config 작성
 - [ ] test_route 작성
 - [ ] requirements.txt 반영
-- [ ] testconfig, 테스트케이스 못타게 처리
 
 #### 플라스크 테스트 
 - https://flask.palletsprojects.com/en/1.1.x/testing
