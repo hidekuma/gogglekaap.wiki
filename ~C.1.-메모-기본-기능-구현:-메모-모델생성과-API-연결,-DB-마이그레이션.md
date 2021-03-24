@@ -4,11 +4,8 @@
 - https://github.com/hidekuma/gogglekaap/compare/2.2.0...2.3.0
 
 #### TODO
-- 
-
-----
-
-#### 레퍼런스
-- 
+- [ ] 메모 모델생성
+- [ ] 디비 마이그레이션
+- [ ] 메모 API 네임스페이스 연결
 
 ----
