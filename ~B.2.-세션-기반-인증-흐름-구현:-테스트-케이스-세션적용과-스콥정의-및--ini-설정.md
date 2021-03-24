@@ -6,6 +6,10 @@
 #### TODO
 - [ ] ptw
 - [ ] pytest.ini
+```
+[pytest]
+addopts = -vv
+```
 - [ ] fixture - session scope
 - [ ] sqlite 삭제
 - [ ] 테스트 클라이언트에 세션입히기
