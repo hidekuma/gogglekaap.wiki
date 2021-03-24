@@ -1,1 +1,2 @@
-Welcome to the gogglekaap wiki!
+# Goggle Kaap 프로젝트 페이지입니다.
+- 현재, 1.23.0 버전까지 작성완료.
