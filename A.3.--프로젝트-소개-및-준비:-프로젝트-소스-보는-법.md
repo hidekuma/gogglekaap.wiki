@@ -27,7 +27,7 @@ git tag -d $(git tag) # 이미 pull해온 로컬 태그들을 전부 제거 후
 git pull # 다시 pull 해온다
 ```
 
-#### 버전으로 브랜치 강제 전환
+#### 특정버전으로 브랜치 강제 전환
 변경점을 전부 초기화하므로, 사용에 주의
 ```bash
 git clone https://github.com/hidekuma/gogglekaap.git
