@@ -25,7 +25,7 @@
   - [ ] FLASK_APP, FLASK_ENV 이해 
   - [ ] 디버깅 모드 / 프로덕션 모드 차이 이해
   - [ ] port, host, debug 인자
-
+- [ ] __name__ 
 ----
 
 #### 레퍼런스
