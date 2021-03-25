@@ -1,13 +1,5 @@
 ## 프로젝트 소스 보는 법
 
-#### gitignore 설정은 아래 사이트에서 진행
-- https://www.toptal.com/developers/gitignore
-- `python`, `macos`, `window`, `flask`
-- etc..
-  - `*.db`: sqlite 
-
-----
-
 #### 브랜치
 - `main`: 미리 작성된 제공용 소스코드
 - `dev`: 강의 시뮬용이므로 신경쓰시지 않으셔도 됩니다
