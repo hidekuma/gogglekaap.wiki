@@ -11,7 +11,11 @@
 ```
 
 #### TODO
-- [ ] gitignore 세팅 (python, macos, window, flask, sqlite)
+- [ ] gitignore 세팅
+  - https://www.toptal.com/developers/gitignore
+  - `python`, `macos`, `window`, `flask`
+  - etc..
+    - `*.db`: sqlite 
 - [ ] flask 설치
 - [ ] 의존성 기록 (requirements.txt 작성)
   - [ ] requirements.txt 기반 삭제, 생성 시뮬
