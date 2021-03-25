@@ -14,6 +14,6 @@
 ----
 
 #### 레퍼런스
-- https://flask.palletsprojects.com/en/1.1.x/config/
+- https://flask.palletsprojects.com/en/1.1.x/config/#SEND_FILE_MAX_AGE_DEFAULT
 
 ----
