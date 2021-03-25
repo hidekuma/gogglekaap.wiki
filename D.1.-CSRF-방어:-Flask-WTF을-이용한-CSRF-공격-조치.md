@@ -15,6 +15,7 @@
 - [ ] login.html
 - [ ] register.html
 - [ ] csrf_token 노출 시켜보기
+- [ ] form 노출 시켜보기
 
 ----
 
