@@ -9,8 +9,8 @@
 import b
 
 def print_a():
-    print('a: print_a')
-    return b.print_b()
+    print('a')
+    b.print_b()
 
 print_a()
 ```
@@ -18,11 +18,11 @@ print_a()
 import a
 
 def print_b():
-    print('b: print_b')
+    print('b')
 
 def print_c():
-    print('b: print_c')
-    return a.print_a()
+    print('c')
+    a.print_a()
 ```
 - [ ] create_app 작성 및 이해 (팩토리 패턴)
 - [ ] test.py로 확인해보기
