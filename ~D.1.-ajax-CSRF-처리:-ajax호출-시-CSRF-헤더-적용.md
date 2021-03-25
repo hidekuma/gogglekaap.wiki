@@ -9,4 +9,5 @@
 
 #### 레퍼런스
 - https://flask-wtf.readthedocs.io/en/stable/csrf.html#javascript-requests
+- csrf.exempt(api)
 ----
