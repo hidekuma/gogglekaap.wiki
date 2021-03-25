@@ -9,6 +9,7 @@
   - create_app 기동 로그 찍기
   - `FLASK_APP=gogglekaap flask run`
 - [ ] 순환참조 장애
+  - import time, runtime (함수, 클래스의 함수 등)
 ```python
 import b
 
