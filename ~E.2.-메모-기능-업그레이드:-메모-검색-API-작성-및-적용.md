@@ -4,7 +4,7 @@
 - https://github.com/hidekuma/gogglekaap/compare/2.13.0...2.14.0
 
 #### TODO
-- 
+- [ ] 검색 쿼리 작성
 
 ----
 
