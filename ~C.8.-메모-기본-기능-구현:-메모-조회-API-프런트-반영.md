@@ -9,6 +9,6 @@
 
 
 #### 레퍼런스
-- append
+- https://masonry.desandro.com/methods.html#appended
 
 ----
