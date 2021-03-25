@@ -7,12 +7,14 @@
 
 #### TODO
 - [ ] flask wtf 설치
+- [ ] 의존성 패키지 기록
 - [ ] flask config 시큐리티 설정
-- [ ] flask wtf 정의
-- [ ] csrf_token 노출 시켜보기
-- [ ] flask form 만들기
+- [ ] flask wtf 이니셜라이즈
+- [ ] flask form 틀 만들기
+- [ ] login, register, logout 엔드포인트작성
 - [ ] login.html
 - [ ] register.html
+- [ ] csrf_token 노출 시켜보기
 
 ----
 
