@@ -6,3 +6,7 @@
 #### TODO
 - [ ] CSRF 헤더 적용
 ----
+
+#### 레퍼런스
+- https://flask-wtf.readthedocs.io/en/stable/csrf.html#javascript-requests
+----
