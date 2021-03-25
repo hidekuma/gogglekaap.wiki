@@ -21,6 +21,7 @@
   - [ ] requirements.txt 기반 삭제, 생성 시뮬
 - [ ] [app.py 작성](https://flask.palletsprojects.com/en/1.1.x/quickstart/)
 - [ ] flask run
+  - `FLASK_APP=gogglekaap/app.py:app flask run`
   - [ ] 앱실행 (OS 별 문서확인)
   - [ ] FLASK_APP, FLASK_ENV 이해 
   - [ ] 디버깅 모드 / 프로덕션 모드 차이 이해
