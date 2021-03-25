@@ -3,7 +3,7 @@ Python 기반 _**micro**_ 프레임워크
 #### What does “micro” mean?
 > The “micro” in microframework means Flask aims to keep the core simple but extensible. <br/>
 > Everything else is up to you, so that Flask can be everything you need and nothing you don’t.
->> Flask를 심플하지만 확장가능하게 유지한것을 의미한다.<br/>
+>> 심플하지만 확장가능하게 유지한것을 의미한다.<br/>
 즉, 어떻게 사용하냐에 따라 좋은 프레임워크가 될 수 있고 그렇지 않을 수도 있다.
 
 ---- 
