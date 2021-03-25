@@ -4,7 +4,7 @@
 - https://github.com/hidekuma/gogglekaap/compare/2.6.0...2.7.0
 
 #### TODO
-- [ ] 단수 조회 API
+- [ ] 메모 생성 API
 
 ----
 
