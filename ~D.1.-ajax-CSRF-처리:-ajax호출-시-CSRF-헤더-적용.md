@@ -1,1 +1,8 @@
 ## ajax호출 시 CSRF 헤더 적용
+
+#### 소스버전
+- https://github.com/hidekuma/gogglekaap/compare/2.11.0...2.12.0
+
+#### TODO
+- [ ] CSRF 헤더 적용
+----
