@@ -13,6 +13,11 @@
 - `2.x.x` = 강의 소스 (프로젝트)
 - `3.x.x` = 이후 추가적으로 갱신되는 소스
 
+#### 소스 가져오기
+```bash
+git clone https://github.com/hidekuma/gogglekaap.git
+```
+
 #### 원격 저장소 태그에 변경점이 있을경우
 ```
 git tag -d $(git tag) # 이미 pull해온 로컬 태그들을 전부 제거 후
