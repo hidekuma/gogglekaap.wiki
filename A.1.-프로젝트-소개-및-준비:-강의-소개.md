@@ -13,6 +13,7 @@
         - Python script 실행방법
     - pip
     - Docker
+    - git
     - HTML, CSS, JS
 ---- 
 
