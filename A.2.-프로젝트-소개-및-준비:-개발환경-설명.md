@@ -1,7 +1,7 @@
 ## 개발환경 설명
 
 #### 장비
-window사용자 분들은 세팅이 어려우시다면 WSL2 - ubuntu환경을 추천드립니다.
+window사용자 분들은 세팅이 어려우시다면 [WSL2](https://ko.wikipedia.org/wiki/%EB%A6%AC%EB%88%85%EC%8A%A4%EC%9A%A9_%EC%9C%88%EB%8F%84%EC%9A%B0_%ED%95%98%EC%9C%84_%EC%8B%9C%EC%8A%A4%ED%85%9C) - ubuntu환경을 추천드립니다.
 - mac OS
 
 #### IDE
