@@ -30,6 +30,7 @@ CSRF (Cross Site Request Forgery)의 약자로, 사이트간 요청 위조를 �
 3. 공격 대상 서버의 Web 응용 프로그램은 잘못된 요청을 처리하고 사용자가 의도하지 않은 처리를 진행한다.
 
 ```html
+# 클릭하면 100만원 이라는 버튼이였는데...!
 <form action="http://test.com/api/user" method="put"> 
   <input type="hidden" name="password" value="123456" /> 
   <input type="submit" value="클릭하면 100만원"/>
