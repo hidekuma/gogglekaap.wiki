@@ -4,7 +4,7 @@
 - https://github.com/hidekuma/gogglekaap/compare/2.9.0...2.10.0
 
 #### TODO
-- [ ] 
+- [ ] 메모 조회 API 프런트 반영
 ----
 
 
