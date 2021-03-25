@@ -5,6 +5,7 @@
 
 #### TODO
 - [ ] [create_app 작성 및 이해](https://flask.palletsprojects.com/en/1.1.x/patterns/appfactories/)
+  - `FLASK_APP=gogglekaap flask run`
 - [ ] 순환참조 장애
 ```python
 import b
