@@ -10,5 +10,6 @@
 
 #### 레퍼런스
 - https://masonry.desandro.com/methods.html#appended
+- https://masonry.desandro.com/methods.html#layout-masonry
 
 ----
