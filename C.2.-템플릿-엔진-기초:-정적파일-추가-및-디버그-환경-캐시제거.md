@@ -4,12 +4,13 @@
 - https://github.com/hidekuma/gogglekaap/compare/1.5.3...1.6.0
 
 #### TODO
+- [ ] style.css 파일생성
+  - [ ] 연결
+  - [ ] flask routes
 - [ ] 정적파일 기본 캐시에 관해 (크롬 개발자 도구)
 - [ ] flask config 수정
-- [ ] 디버깅 모드에서 캐시 제거
+  - [ ] 디버깅 모드에서 캐시 제거
 - [ ] url_for를 통한 정적파일 서빙
-- [ ] style.css 파일만 생성
-- [ ] flask routes
 
 ----
 
