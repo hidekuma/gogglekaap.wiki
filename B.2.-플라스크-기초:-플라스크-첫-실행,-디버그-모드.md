@@ -19,7 +19,7 @@
 - [ ] flask 설치
 - [ ] 의존성 기록 (requirements.txt 작성)
   - [ ] requirements.txt 기반 삭제, 생성 시뮬
-- [ ] app.py 작성
+- [ ] [app.py 작성](https://flask.palletsprojects.com/en/1.1.x/quickstart/)
 - [ ] flask run
   - [ ] 앱실행 (OS 별 문서확인)
   - [ ] FLASK_APP, FLASK_ENV 이해 
