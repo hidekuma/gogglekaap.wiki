@@ -1,4 +1,5 @@
 ## 플라스크 플래싱으로 폼 유효성 검사 결과 노출
+가장 빠르게 에러를 프런트에 노출시킬수있는 방법
 
 #### 소스버전
 - https://github.com/hidekuma/gogglekaap/compare/1.9.1...1.10.0
