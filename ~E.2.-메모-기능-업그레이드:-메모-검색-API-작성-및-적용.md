@@ -5,3 +5,9 @@
 
 #### TODO
 - 
+
+----
+
+#### 레퍼런스
+- https://docs.sqlalchemy.org/en/13/orm/extensions/associationproxy.html?highlight=like#sqlalchemy.ext.associationproxy.ColumnAssociationProxyInstance.like
+----
