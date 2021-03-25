@@ -4,7 +4,7 @@
 - https://github.com/hidekuma/gogglekaap/compare/1.0.0...1.1.0
 
 #### TODO
-- [ ] create_app 작성 및 이해 (팩토리 패턴)
+- [ ] [create_app 작성 및 이해](https://flask.palletsprojects.com/en/1.1.x/patterns/appfactories/)
 - [ ] 순환참조 장애
 ```python
 import b
