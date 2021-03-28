@@ -1,9 +1,11 @@
 ## 프로젝트 소스 보는 법
 
 #### 브랜치
+##### 메인
 - `main`: 미리 작성된 제공용 소스코드
-- `dev`: 강의 시뮬용이므로 신경쓰시지 않으셔도 됩니다
-- `edu`: 강의용 브랜치
+- `newbie`: `0.0.0`버전 브랜치
+- `edu`: `0.0.0`버전을 시작으로 하는 강의용 브랜치
+- `dev`: 강의 시뮬용(신경쓰시지 않으셔도 됩니다)
 
 ----
 
@@ -16,6 +18,12 @@
 #### 소스 가져오기
 ```bash
 git clone https://github.com/hidekuma/gogglekaap.git
+```
+
+#### 첫번째 강의소스로 같이 시작하기
+```bash
+git clone https://github.com/hidekuma/gogglekaap.git
+git checkout newbie
 ```
 
 #### 원격 저장소 태그에 변경점이 있을경우
