@@ -7,14 +7,6 @@
 - `edu`: `0.0.0`버전을 시작으로 하는 강의용 브랜치
 - `dev`: 강의 시뮬용(신경쓰시지 않으셔도 됩니다)
 
-----
-
-#### 버전관리
-- `0.0.0` = github init
-- `1.x.x` = 강의 소스 (기초)
-- `2.x.x` = 강의 소스 (프로젝트)
-- `3.x.x` = 이후 추가적으로 갱신되는 소스
-
 #### 소스 가져오기
 ```bash
 git clone https://github.com/hidekuma/gogglekaap.git
@@ -25,6 +17,13 @@ git clone https://github.com/hidekuma/gogglekaap.git
 git clone https://github.com/hidekuma/gogglekaap.git
 git checkout newbie
 ```
+----
+
+#### 버전관리
+- `0.0.0` = github init
+- `1.x.x` = 강의 소스 (기초)
+- `2.x.x` = 강의 소스 (프로젝트)
+- `3.x.x` = 이후 추가적으로 갱신되는 소스
 
 #### 원격 저장소 태그에 변경점이 있을경우
 ```
