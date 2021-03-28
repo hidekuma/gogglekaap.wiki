@@ -15,6 +15,7 @@ git clone https://github.com/hidekuma/gogglekaap.git
 ```bash
 git clone https://github.com/hidekuma/gogglekaap.git
 git checkout newbie
+git checkoub -b {your branch name}
 ```
 ----
 
