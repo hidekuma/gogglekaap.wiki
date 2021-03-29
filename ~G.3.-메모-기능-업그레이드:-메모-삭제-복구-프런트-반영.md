@@ -6,3 +6,7 @@
 #### TODO
 - [ ] 메모 삭제 복구 프런트 반영
 ----
+
+#### 레퍼런스
+- https://masonry.desandro.com/methods.html#remove
+----
