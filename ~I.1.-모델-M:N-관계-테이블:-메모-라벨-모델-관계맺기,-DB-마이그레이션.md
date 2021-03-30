@@ -17,4 +17,13 @@
 
 - [ ] 기본키를 구성하는 컬럼이 복수일 수는 있어도 기본키가 복수일 수는 없다
 
+#### 설명
+```python
+    labels = db.relationship(
+        'Label', # 라벨과의 연관성을 가져라
+        secondary=memos_labels, # 다대다 관계 테이블을 참조하라
+        backref=db.backref('memos') # Label객체에서도 memos객체 접근하도록 처리하라
+    )
+
+```
 ----
