@@ -14,6 +14,10 @@
 
 ----
 
+#### ERD
+![linkedimg](https://user-images.githubusercontent.com/35549955/112933356-a4a08700-915a-11eb-9365-58fa100e33a5.png)
+
+----
 #### 레퍼런스
 - https://flask.palletsprojects.com/en/1.1.x/patterns/fileuploads/#a-gentle-introduction
 
