@@ -9,3 +9,8 @@
 - [ ] 메모 API 네임스페이스 연결
 
 ----
+
+#### ERD
+![usermemo](https://user-images.githubusercontent.com/35549955/112932906-bdf50380-9159-11eb-8d3f-6ebd3b4538c7.png)
+
+----
