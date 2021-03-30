@@ -4,7 +4,9 @@
 - https://github.com/hidekuma/gogglekaap/compare/2.22.0...2.23.0
 
 #### TODO
-- [ ]
+- [ ] 라벨 모델 생성
+- [ ] 라벨 네임스페이스 생성
+- [ ] 디비 마이그레이션
 
 ----
 
