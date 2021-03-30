@@ -10,3 +10,8 @@
   - [ ] 메모 조회 - 삭제플래그
 
 ----
+
+#### ERD
+![isdeleted](https://user-images.githubusercontent.com/35549955/112933580-17116700-915b-11eb-8a3b-00d48f71030e.png)
+
+----
