@@ -4,7 +4,8 @@
 - https://github.com/hidekuma/gogglekaap/compare/2.28.0...2.29.0
 
 #### TODO
-- [ ]
+- [ ] 다대다 테이블 이해하기
+- [ ] 메모, 라벨 테이블 관계맺기
 
 ----
 
