@@ -4,7 +4,7 @@
 - https://github.com/hidekuma/gogglekaap/compare/2.30.0...2.31.0
 
 #### TODO
-- [ ] 
+- [ ] API 문서확인 (모델과, 마샬링 리스폰스)
 ----
 
 #### 레퍼런스
