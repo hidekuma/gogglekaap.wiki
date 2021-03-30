@@ -9,6 +9,10 @@
 ----
 
 #### ERD
+##### AS-IS
+![labell](https://user-images.githubusercontent.com/35549955/112934173-27761180-915c-11eb-85b6-f6104c202695.png)
+
+##### TO-BE
 ![labelmemo](https://user-images.githubusercontent.com/35549955/112934816-88eab000-915d-11eb-8e9c-d6d47a3a4502.png)
 
 ----
