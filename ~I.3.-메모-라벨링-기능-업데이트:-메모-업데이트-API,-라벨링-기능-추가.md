@@ -6,3 +6,6 @@
 #### TODO
 - [ ] 
 ----
+
+#### 레퍼런스
+- https://flask-restx.readthedocs.io/en/latest/marshalling.html#nested-field
