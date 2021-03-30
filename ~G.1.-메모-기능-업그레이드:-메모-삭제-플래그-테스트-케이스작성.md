@@ -12,6 +12,6 @@
 ----
 
 #### ERD
-![isdeleted](https://user-images.githubusercontent.com/35549955/112933580-17116700-915b-11eb-8a3b-00d48f71030e.png)
+![isdeletedrealll](https://user-images.githubusercontent.com/35549955/112934529-f5b17a80-915c-11eb-82db-c9c9a2ace50c.png)
 
 ----
