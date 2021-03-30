@@ -8,8 +8,7 @@
 - [ ] 라벨 네임스페이스 생성
 - [ ] 디비 마이그레이션
 - [ ] content와 user_id를 이용한 유니크 생성
-  - [ ] 에러재현 ```ERROR 1062 (23000): Duplicate entry 'test-1' for key 'uk_content_user_id'
-```
+  - [ ] 에러재현 ```ERROR 1062 (23000): Duplicate entry 'test-1' for key 'uk_content_user_id'```
 ----
 
 #### ERD
