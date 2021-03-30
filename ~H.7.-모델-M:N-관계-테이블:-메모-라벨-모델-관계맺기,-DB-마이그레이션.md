@@ -1,5 +1,10 @@
 ## 메모 라벨 모델 관계맺기, DB 마이그레이션
 
+#### 소스버전
+- https://github.com/hidekuma/gogglekaap/compare/2.28.0...2.29.0
+
+#### TODO
+- [ ]
 
 ----
 
