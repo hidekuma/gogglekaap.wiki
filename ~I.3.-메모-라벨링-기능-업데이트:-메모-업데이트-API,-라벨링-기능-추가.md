@@ -9,3 +9,6 @@
 
 #### 레퍼런스
 - https://flask-restx.readthedocs.io/en/latest/marshalling.html#nested-field
+- https://flask-restx.readthedocs.io/en/latest/parsing.html#multiple-values-lists
+
+----
