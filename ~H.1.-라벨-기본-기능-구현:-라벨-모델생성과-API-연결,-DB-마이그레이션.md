@@ -9,6 +9,7 @@
 ----
 
 #### ERD
-![label](https://user-images.githubusercontent.com/35549955/112934098-fc8bbd80-915b-11eb-97c0-9f75dd80d87a.png)
+![labell](https://user-images.githubusercontent.com/35549955/112934173-27761180-915c-11eb-85b6-f6104c202695.png)
+
 
 ----
