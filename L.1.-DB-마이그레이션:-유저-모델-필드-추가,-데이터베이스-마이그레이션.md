@@ -9,3 +9,8 @@
 - [ ] 버전 파일 확인하기
 
 ----
+
+#### 유저모델
+![usermodel2](https://user-images.githubusercontent.com/35549955/112933131-378cf180-915a-11eb-9cbf-20802bff8ff0.png)
+
+----
