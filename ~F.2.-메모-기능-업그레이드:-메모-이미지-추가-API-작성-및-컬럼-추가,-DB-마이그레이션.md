@@ -15,7 +15,7 @@
 ----
 
 #### ERD
-![linkedimg](https://user-images.githubusercontent.com/35549955/112933356-a4a08700-915a-11eb-9365-58fa100e33a5.png)
+![linkedreal](https://user-images.githubusercontent.com/35549955/112933575-1547a380-915b-11eb-9fe9-ceb8b828d302.png)
 
 ----
 #### 레퍼런스
