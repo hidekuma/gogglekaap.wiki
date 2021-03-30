@@ -6,6 +6,11 @@
 #### TODO
 - [ ] 다대다 테이블 이해하기
 - [ ] 메모, 라벨 테이블 관계맺기
+- [ ] 더미데이터 생성 및 테이블 상태보기
+  - ```bash
+show create table memos_labels;
+```
+- [ ] flask shell
 
 ----
 
@@ -26,8 +31,5 @@
         backref=db.backref('memos') # Label객체에서도 memos객체 접근하도록 처리하라
     )
 
-```
-```bash
-show create table memos_labels;
 ```
 ----
