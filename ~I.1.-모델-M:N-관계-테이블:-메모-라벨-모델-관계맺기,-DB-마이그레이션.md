@@ -26,4 +26,7 @@
     )
 
 ```
+```bash
+show create table memos_labels;
+```
 ----
