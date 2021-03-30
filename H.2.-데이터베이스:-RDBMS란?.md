@@ -115,6 +115,9 @@ mysql> describe memo;
 - [ ] 오토인크리먼트 및 듀플리케이트 엔트리 장애 재현 (Duplicate entry '1' for key 'PRIMARY)
 - [ ] 관계없는 엉뚱한 데이터 넣을 시, 제약 장애 재현(a foreign key constraint fails)
 
+#### 도식화
+![usermemo](https://user-images.githubusercontent.com/35549955/112932906-bdf50380-9159-11eb-8d3f-6ebd3b4538c7.png)
+
 ----
 
 #### ACID
