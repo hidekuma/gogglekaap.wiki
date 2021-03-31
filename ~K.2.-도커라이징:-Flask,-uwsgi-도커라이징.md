@@ -6,6 +6,15 @@
 #### TODO
 - [ ] Flask 도커라이징
 - [ ] uwsgi 도커라이징
+
+----
+
+### gunicorn
+```bash
+dkr run --rm -it -d --name gktest -p 8080:8080 gktest
+```
+
+
 ----
 
 #### 레퍼런스
