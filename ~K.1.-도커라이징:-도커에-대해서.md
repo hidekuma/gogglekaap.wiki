@@ -12,10 +12,6 @@
 
 즉, 현재 나의 호스트 PC/서버의 OS환경을 신경쓸 필요없이 도커만 설치되어있다면, 원하는 애플리케이션을 실행시킬 수 있습니다.
 
-![dkr](https://user-images.githubusercontent.com/35549955/113110756-667e9280-9242-11eb-83ad-5a2f1e600113.png)
-
-_<출처 : https://docs.docker.com/get-started/overview/ >_
-
 ----
 
 ### 도커 컨테이너
@@ -26,6 +22,11 @@ $ docker ps
 CONTAINER ID   IMAGE       COMMAND                  CREATED        STATUS        PORTS                               NAMES
 f350eea40660   mysql:5.7   "docker-entrypoint.s…"   27 hours ago   Up 27 hours   0.0.0.0:3306->3306/tcp, 33060/tcp   testdb
 ```
+
+![dkr](https://user-images.githubusercontent.com/35549955/113110756-667e9280-9242-11eb-83ad-5a2f1e600113.png)
+
+_<출처 : https://docs.docker.com/get-started/overview/ >_
+
 ----
 
 ### 도커 컨테이너와 Virtual Machine
