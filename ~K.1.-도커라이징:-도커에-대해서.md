@@ -12,6 +12,10 @@
 
 즉, 현재 나의 호스트 PC/서버의 OS환경을 신경쓸 필요없이 도커만 설치되어있다면, 원하는 애플리케이션을 실행시킬 수 있습니다.
 
+![dkr](https://user-images.githubusercontent.com/35549955/113110756-667e9280-9242-11eb-83ad-5a2f1e600113.png)
+
+<출처: https://docs.docker.com/get-started/overview/>
+
 ----
 
 ### 도커 컨테이너
