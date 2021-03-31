@@ -78,6 +78,7 @@ docker run --rm -d --name testdb \
 mysql:5.7 \
 --character-set-server=utf8 \
 --collation-server=utf8_general_ci
+
 flask db upgrade
 ```
 
