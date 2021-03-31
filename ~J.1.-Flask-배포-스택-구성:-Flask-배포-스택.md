@@ -43,3 +43,9 @@ WSGI(=위스키)는 Python application이 Web Server와 통신하기 위한 표�
 
 ----
  
+### 결과적으로
+- 웹서버 (Nginx)
+- WSGI (gunicorn)
+- 파이썬 앱 (Flask)
+
+----
