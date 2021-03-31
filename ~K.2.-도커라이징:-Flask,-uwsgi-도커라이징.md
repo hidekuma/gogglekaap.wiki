@@ -7,3 +7,6 @@
 - [ ] Flask 도커라이징
 - [ ] uwsgi 도커라이징
 ----
+
+#### 레퍼런스
+ - https://docs.gunicorn.org/en/latest/run.html
