@@ -49,3 +49,8 @@ WSGI(=위스키)는 Python application이 Web Server와 통신하기 위한 표�
 - 파이썬 앱 (Flask)
 
 ----
+
+#### 레퍼런스
+- https://flask.palletsprojects.com/en/1.1.x/deploying/wsgi-standalone/#gunicorn
+
+---
