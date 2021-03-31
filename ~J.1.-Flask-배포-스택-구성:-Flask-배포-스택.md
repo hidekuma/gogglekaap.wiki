@@ -2,7 +2,7 @@
 ### flask run
 아래 내용을 자세히 읽어봅시다.
 ```bash
-$ FLASK_ENV=production flask run                                                                                                                       
+FLASK_ENV=production flask run                                                                                                                       
  * Serving Flask app "gogglekaap"
  * Environment: production
    WARNING: This is a development server. Do not use it in a production deployment.
