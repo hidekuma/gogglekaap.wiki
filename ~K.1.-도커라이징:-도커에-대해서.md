@@ -18,7 +18,7 @@
 도커를 통해 실행된 소프트웨어 구동 격리 환경
 
 ```bash
-docker ps
+$ docker ps
 CONTAINER ID   IMAGE       COMMAND                  CREATED        STATUS        PORTS                               NAMES
 f350eea40660   mysql:5.7   "docker-entrypoint.s…"   27 hours ago   Up 27 hours   0.0.0.0:3306->3306/tcp, 33060/tcp   testdb
 ```
@@ -56,7 +56,7 @@ VM은 OS전체를 띄우기 때문에, 비교적 무겁고 성능문제가 존�
 도커이미지는 쉽게 꺼내어 쓰기 쉽도록 Docker hub나 Docker registry 저장소를 만들어 관리할 수 있습니다.
 
 ```bash
-docker build -t asdf .                                                                                                                                  2.7.0
+$ docker build -t asdf .                                                                                                                                  2.7.0
 [+] Building 0.2s (14/14) FINISHED
  => [internal] load build definition from Dockerfile                                                                                                    0.0s
  => => transferring dockerfile: 37B                                                                                                                     0.0s
