@@ -1,5 +1,5 @@
 ## Flask 배포 스택
-
+### flask run
 ```bash
 $ FLASK_ENV=production flask run                                                                                                                       
  * Serving Flask app "gogglekaap"
@@ -10,8 +10,9 @@ $ FLASK_ENV=production flask run
 ```
 >  Do not use it in a production deployment.
    Use a production WSGI server instead.
->> WSGI 서버를 사용하라..!
+>> 실 환경에는, WSGI 서버를 사용하라..!
 
+즉, `flask run' 커맨드는 우리가 지금처럼 개발 및 디버깅을 용이하게 하기 위한, Framework에서 지원하는 소형 웹서버입니다.
 
 ## wsgi
 Web Server Gateway Interface의 약자
