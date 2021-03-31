@@ -9,9 +9,14 @@
 
 ----
 
+### build
+```bash
+docker build -t gktest .
+```
+
 ### gunicorn
 ```bash
-dkr run --rm -it -d --name gktest -p 8080:8080 gktest
+docker run --rm -it -d --name gktest -p 8080:8080 gktest
 ```
 
 
