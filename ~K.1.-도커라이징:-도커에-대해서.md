@@ -1,6 +1,8 @@
 ## 도커에 대해서
 애플리케이션을 신속하게 구축, 테스트 배포할 수 있는 소프트웨어 플랫폼
 
+기초 프로젝트에서 만들었던 mysql을 떠올려볼까요?
+- [데이터베이스 로컬 개발환경 구축](https://github.com/hidekuma/gogglekaap/wiki/H.1.-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4:-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EB%A1%9C%EC%BB%AC-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95)
 
 
 
