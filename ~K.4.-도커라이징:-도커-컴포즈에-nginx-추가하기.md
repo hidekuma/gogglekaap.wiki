@@ -1,1 +1,8 @@
 ## 도커 컴포즈에 nginx 추가하기
+
+#### 소스버전
+- https://github.com/hidekuma/gogglekaap/compare/2.34.0...2.35.0
+
+#### TODO
+- [ ] nginx 추가
+----
