@@ -9,6 +9,7 @@
 ----
 
 #### 레퍼런스
- - https://docs.gunicorn.org/en/latest/run.html
+- https://docs.gunicorn.org/en/latest/run.html
+- https://uwsgi-docs.readthedocs.io/en/latest/WSGIquickstart.html
 
 ----
