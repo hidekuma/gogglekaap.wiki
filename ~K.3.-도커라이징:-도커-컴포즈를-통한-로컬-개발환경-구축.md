@@ -1,1 +1,8 @@
 ## 도커 컴포즈를 통한 로컬 개발환경 구축
+
+#### 소스버전
+- https://github.com/hidekuma/gogglekaap/compare/2.33.0...2.34.0
+
+#### TODO
+- [ ] docker-compose.yml
+----
