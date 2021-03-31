@@ -53,6 +53,30 @@ VM은 OS전체를 띄우기 때문에, 비교적 무겁고 성능문제가 존�
 
 도커이미지는 쉽게 꺼내어 쓰기 쉽도록 Docker hub나 Docker registry 저장소를 만들어 관리할 수 있습니다.
 
+```bash
+$ docker build -t asdf .                                                                                                                                  2.7.0
+[+] Building 0.2s (14/14) FINISHED
+ => [internal] load build definition from Dockerfile                                                                                                    0.0s
+ => => transferring dockerfile: 37B                                                                                                                     0.0s
+ => [internal] load .dockerignore                                                                                                                       0.0s
+ => => transferring context: 34B                                                                                                                        0.0s
+ => [internal] load metadata for docker.io/library/python:3.8                                                                                           0.0s
+ => [1/9] FROM docker.io/library/python:3.8                                                                                                             0.0s
+ => [internal] load build context                                                                                                                       0.0s
+ => => transferring context: 6.72kB                                                                                                                     0.0s
+ => CACHED [2/9] RUN adduser --disabled-password --gecos '' python                                                                                      0.0s
+ => CACHED [3/9] COPY ./requirements.txt /tmp/requirements.txt                                                                                          0.0s
+ => CACHED [4/9] RUN pip install --user -r /tmp/requirements.txt                                                                                        0.0s
+ => CACHED [5/9] RUN pip install --user uwsgi==2.0.19.1                                                                                                 0.0s
+ => CACHED [6/9] COPY --chown=python:python ./ /var/www/gogglekaap                                                                                      0.0s
+ => CACHED [7/9] WORKDIR /var/www/gogglekaap                                                                                                            0.0s
+ => CACHED [8/9] RUN chmod -R 766 /var/www/gogglekaap                                                                                                   0.0s
+ => CACHED [9/9] RUN chmod +x ./etc/docker-entrypoint.sh                                                                                                0.0s
+ => exporting to image                                                                                                                                  0.0s
+ => => exporting layers                                                                                                                                 0.0s
+ => => writing image sha256:469c355ef42649dbcafe1905c4c1c1c5bd8e38ac89915b875068c352dbe22c10                                                            0.0s
+ => => naming to docker.io/library/asdf                                                                                                                 0.0s
+```
 ----
 
 ### 도커 파일
