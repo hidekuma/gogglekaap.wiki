@@ -8,7 +8,7 @@
 - [ ] .env 파일 작성
 ----
 
-#### gunicorn
+## gunicorn
 ### build and run
 ```bash
 docker-compose up --build -d
@@ -27,7 +27,7 @@ docker logs -tf gk-web
 ```
 ----
 
-#### uwsgi
+## uwsgi
 ```bash
 docker-compose -f uwsgi.docker-compose.yml up --build -d      
 docker-compose -f uwsgi.docker-compose.yml down 
