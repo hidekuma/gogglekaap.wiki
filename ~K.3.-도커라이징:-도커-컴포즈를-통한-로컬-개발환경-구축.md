@@ -6,3 +6,20 @@
 #### TODO
 - [ ] docker-compose.yml
 ----
+
+
+### build and run
+```bash
+docker-compose up --build -d
+```
+
+### down
+```bash
+docker-compose down
+```
+
+### check
+```bash
+docker ps -a
+```
+----
