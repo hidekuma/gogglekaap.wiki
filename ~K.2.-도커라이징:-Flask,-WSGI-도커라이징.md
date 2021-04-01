@@ -1,4 +1,4 @@
-## Flask, uwsgi 도커라이징
+## Flask, WSGI 도커라이징
 
 #### 소스버전
 - https://github.com/hidekuma/gogglekaap/compare/2.32.0...2.33.0
