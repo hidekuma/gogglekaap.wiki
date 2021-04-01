@@ -4,6 +4,7 @@
 - https://github.com/hidekuma/gogglekaap/compare/1.3.0...1.4.0
 
 #### TODO
+- [ ] [HTTP 리퀘스트](https://developer.mozilla.org/ko/docs/Web/HTTP/Methods)
 - [ ] POST, form데이터조회
 - [ ] GET, 쿼리파라미터 조회
 - [ ] JSON 데이터조회
