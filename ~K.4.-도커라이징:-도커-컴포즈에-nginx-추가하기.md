@@ -5,6 +5,7 @@
 
 #### TODO
 - [ ] nginx 추가
+- [ ] 소켓 통신으로 전환
 ----
 
 ### copy nginx.conf
