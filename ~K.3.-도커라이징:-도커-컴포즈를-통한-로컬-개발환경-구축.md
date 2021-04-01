@@ -26,3 +26,6 @@ docker ps -a
 docker logs -tf gk-web
 ```
 ----
+
+dkrp -f uwsgi.docker-compose.yml up --build -d      
+dkrp -f uwsgi.docker-compose.yml down 
