@@ -21,6 +21,8 @@
 #### CSRF란
 CSRF (Cross Site Request Forgery)의 약자로, 사이트간 요청 위조를 뜻합니다.
 <br/>희생자의 의지와 무관하게 공격자가 의도한 작업이 진행 되게끔 유도하는 해킹방법입니다.
+- [HTTP](https://developer.mozilla.org/ko/docs/Web/HTTP)
+  - [ ] [HTTP 설명 보조](https://github.com/hidekuma/gogglekaap/wiki/G.1.-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84:-%EC%84%B8%EC%85%98%EC%9D%B4%EB%9E%80%3F)
 
 ```html
 # 클릭하면 100만원 이라는 버튼이였는데...!
