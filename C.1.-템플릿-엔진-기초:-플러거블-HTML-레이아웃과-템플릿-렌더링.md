@@ -20,12 +20,12 @@
   - [ ] test.py
   - [ ] __init__.py 내부
 - [ ] index.html
+  - [ ] render template
 - [ ] layout.html (extend)
 - [ ] head
   - [ ] super()
 - [ ] indent
 - [ ] 404 에러 핸들링
-- [ ] render template
 
 ----
 
