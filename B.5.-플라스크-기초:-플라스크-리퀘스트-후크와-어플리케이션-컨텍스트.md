@@ -26,10 +26,17 @@
 자주 사용되는 앱 컨텍스트에는 `g`와 `current_app`이 있습니다. 요청이 생성되고, 완료될 때 동일하게 생성 및 제거 됩니다.
 
 ##### g (=global)
+```python
+from flask import g
+```
 - `g` 의 일반적 사용은 요청 중 자원 관리용도로 사용됩니다. (컨텍스트 내에서 전역)
 - 각각의 request 내에서만 값이 유효한 스레드 로컬 변수이므로 각 리퀘스트는 자원을 공유하지 않습니다.
 
 ##### current_app
+```python
+from flask import current_app
+current_app.config['DEBUG']
+```
 - 활성화된 어플리케이션을 위한 인스턴스
 - 예를 들어, app인스턴스를 import하지 않고도, app의 config 정보를 조회할 수 있습니다. (앱과의연결고리?)
     - 이로써, 순환 참조 에러를 사전에 예방할 수 있습니다.
