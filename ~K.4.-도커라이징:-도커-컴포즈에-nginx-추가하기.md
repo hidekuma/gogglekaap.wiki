@@ -6,3 +6,8 @@
 #### TODO
 - [ ] nginx 추가
 ----
+
+### copy nginx.conf
+```bash
+docker cp gk-nginx:/etc/nginx/conf.d/default.conf ./etc/nginx     
+```
