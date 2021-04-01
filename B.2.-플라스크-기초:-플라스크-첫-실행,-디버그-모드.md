@@ -18,7 +18,7 @@
     - `*.db`: sqlite 
     - `.vscode` : vscode 설정파일
 - [ ] 가상환경설치
-  - [ ] vscode 인터프리터 설정
+  - [ ] vscode 인터프리터 설정 (커맨드 쉬프트 P)
 - [ ] flask 설치
 - [ ] 의존성 기록 (requirements.txt 작성)
   - [ ] requirements.txt 기반 삭제, 생성 시뮬
