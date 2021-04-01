@@ -22,5 +22,5 @@ from flask import request, session
 #### 레퍼런스
 - https://flask.palletsprojects.com/en/1.1.x/quickstart/#accessing-request-data
 - https://flask.palletsprojects.com/en/1.1.x/api/#flask.Request
-- https://httpie.io/docs
+- https://github.com/hidekuma/gogglekaap/wiki/J.1.--Restful-API:-RESTful%EC%9D%98-%EB%8C%80%ED%91%9C%EC%A0%81%EC%9D%B8-%ED%8A%B9%EC%A7%95-%ED%9B%91%EC%96%B4%EB%B3%B4%EA%B8%B0
 ----
