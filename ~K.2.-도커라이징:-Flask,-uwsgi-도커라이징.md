@@ -19,6 +19,12 @@ docker build -t gktest .
 docker run --rm -it -d --name gktest -p 8080:8080 gktest
 ```
 
+### check
+```bash
+docker ps -a
+
+docker logs -tf gktest
+```
 
 ----
 
