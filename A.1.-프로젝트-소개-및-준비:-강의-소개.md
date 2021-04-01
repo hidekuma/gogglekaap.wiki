@@ -66,7 +66,7 @@
     - Flask-Migrate
         - Database Migration
     - Flask deployment
-        - uwsgi
+        - WSGI
         - nginx
         - docker
         - docker-compose
