@@ -9,7 +9,8 @@
   - [ ] flask routes
 - [ ] 정적파일 기본 캐시에 관해 (크롬 개발자 도구)
 - [ ] flask config 수정
-  - [ ] 디버깅 모드에서 캐시 제거
+  - [ ] SEND_FILE_MAX_AGE_DEFAULT - 디버깅 모드에서 캐시 제거 
+  - [ ] TEMPLATES_AUTO_RELOAD - 템플릿 리로드
 - [ ] url_for를 통한 정적파일 서빙
 
 ----
