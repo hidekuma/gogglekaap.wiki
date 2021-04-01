@@ -10,6 +10,9 @@
 ----
 
 #### 리퀘스트 컨텍스트
+```python
+from flask import request, session
+```
 주요한 리퀘스트 컨텍스트에는 `request`, `session`이 있다.
 클라이언트에 의해 인입된 HTTP 리퀘스트 컨텐츠를 상기 컨텍스트를 통해 손쉽게 접근할 수 있다.
 
