@@ -33,3 +33,5 @@ docker logs -tf gk-web
 docker-compose -f uwsgi.docker-compose.yml up --build -d      
 docker-compose -f uwsgi.docker-compose.yml down 
 ```
+
+----
