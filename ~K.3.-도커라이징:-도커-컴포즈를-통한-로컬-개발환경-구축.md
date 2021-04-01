@@ -21,5 +21,7 @@ docker-compose down
 ### check
 ```bash
 docker ps -a
+
+docker logs -tf gk-web
 ```
 ----
