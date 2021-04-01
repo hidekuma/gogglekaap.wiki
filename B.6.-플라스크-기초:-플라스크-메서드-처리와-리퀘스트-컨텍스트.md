@@ -4,9 +4,10 @@
 - https://github.com/hidekuma/gogglekaap/compare/1.3.0...1.4.0
 
 #### TODO
-- [ ] [HTTP 리퀘스트](https://developer.mozilla.org/ko/docs/Web/HTTP/Methods)
-  - [ ] [HTTP 설명 보조](https://github.com/hidekuma/gogglekaap/wiki/G.1.-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84:-%EC%84%B8%EC%85%98%EC%9D%B4%EB%9E%80%3F)
-  - [ ] [메서드 설명 보조](https://github.com/hidekuma/gogglekaap/wiki/J.1.--Restful-API:-RESTful%EC%9D%98-%EB%8C%80%ED%91%9C%EC%A0%81%EC%9D%B8-%ED%8A%B9%EC%A7%95-%ED%9B%91%EC%96%B4%EB%B3%B4%EA%B8%B0)
+- [HTTP](https://developer.mozilla.org/ko/docs/Web/HTTP)
+  - [ ] [HTTP 메서드](https://developer.mozilla.org/ko/docs/Web/HTTP/Methods)
+    - [ ] [HTTP 설명 보조](https://github.com/hidekuma/gogglekaap/wiki/G.1.-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84:-%EC%84%B8%EC%85%98%EC%9D%B4%EB%9E%80%3F)
+    - [ ] [메서드 설명 보조](https://github.com/hidekuma/gogglekaap/wiki/J.1.--Restful-API:-RESTful%EC%9D%98-%EB%8C%80%ED%91%9C%EC%A0%81%EC%9D%B8-%ED%8A%B9%EC%A7%95-%ED%9B%91%EC%96%B4%EB%B3%B4%EA%B8%B0)
 - [ ] POST, form데이터조회
 - [ ] GET, 쿼리파라미터 조회
 - [ ] JSON 데이터조회
