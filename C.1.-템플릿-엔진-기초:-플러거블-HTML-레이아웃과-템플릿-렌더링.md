@@ -16,12 +16,13 @@
 
 #### TODO
 - [ ] 불필요 소스제거
-  - app.py
-  - test.py
-  - __init__.py 내부
+  - [ ] app.py
+  - [ ] test.py
+  - [ ] __init__.py 내부
 - [ ] index.html
 - [ ] layout.html (extend)
-- [ ] head - super()
+- [ ] head
+  - [ ] super()
 - [ ] indent
 - [ ] 404 에러 핸들링
 - [ ] render template
