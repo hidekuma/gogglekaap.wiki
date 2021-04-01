@@ -35,6 +35,8 @@ Flask의 경우, 지원기능이 적은만큼 필요한 기능을 구현해야 �
 
 즉, 살이 붙으면 붙을수록 개발 cost도 높아집니다.
 
+- 주의점 : 너무 커스텀하지말자
+
 ---- 
 
 #### [Python developers survey 2020](https://www.jetbrains.com/lp/python-developers-survey-2020/)
