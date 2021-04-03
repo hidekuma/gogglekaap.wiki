@@ -31,7 +31,7 @@ def print_c():
 ```
 - [ ] test.py로 확인해보기
 - [ ] flask routes
-- [ ] flask shell -> os.environ
+- [ ] flask shell
 
 ----
 
