@@ -13,10 +13,9 @@
 #### TODO
 - [ ] gitignore 세팅
   - https://www.toptal.com/developers/gitignore
-  - `python`, `macos`, `window`, `flask`
+  - `python`, `macos`, `window`, `flask`, `vscode`
   - etc..
     - `*.db`: sqlite 
-    - `.vscode` : vscode 설정파일
 - [ ] 가상환경설치
   - [ ] vscode 인터프리터 설정 (커맨드 쉬프트 P)
 - [ ] flask 설치
