@@ -5,6 +5,7 @@
 - https://github.com/hidekuma/gogglekaap/compare/1.9.1...1.10.0
 
 #### TODO
+- [ ] [플래싱이란?](https://flask.palletsprojects.com/en/1.1.x/patterns/flashing/)
 - [ ] Flask wtf form 에러를 flask flash로 전환처리
   - Flask wtf 에러 외에 에러와 통합할 필요성이 있기 때문(유저검증이나 패스워드 검증과 같은)
 - [ ] _errors.html 작성
