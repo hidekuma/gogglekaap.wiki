@@ -4,7 +4,6 @@
 - https://github.com/hidekuma/gogglekaap/compare/2.0.0...2.1.0
 
 #### TODO
-- [ ] 정적 / 동적
 - [ ] 유효성 검사 추가
 - [ ] 인덱스 페이지 인입시 로그인페이지로 리디렉션
 - [ ] 유저 API deprecated처리
