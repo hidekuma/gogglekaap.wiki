@@ -160,11 +160,12 @@
 
 ----
 
+#### 버그 수정
+- [링크 - static/_mdlforms.html](https://github.com/hidekuma/gogglekaap/wiki/N.4.-%EA%B8%B0%EC%B4%88-%EB%A7%88%EB%AC%B4%EB%A6%AC-:-%EC%A0%95%EB%A6%AC)
+
 #### 레퍼런스
 - https://getmdl.io/components/index.html#lists-section
 - https://getmdl.io/components/index.html#cards-section
 - https://getmdl.io/components/index.html#layout-section/grid
 
-#### 버그 수정
-- [링크 - static/_mdlforms.html](https://github.com/hidekuma/gogglekaap/wiki/N.4.-%EA%B8%B0%EC%B4%88-%EB%A7%88%EB%AC%B4%EB%A6%AC-:-%EC%A0%95%EB%A6%AC)
 ----
