@@ -1,6 +1,21 @@
 
 ## 기초 마무리 : 정리
 
+#### 오류수정
+##### /static/_mdlforms.html
+###### AS-IS
+```html
+<div width="100%" ...
+```
+![스크린샷 2021-04-11 오후 7 47 43](https://user-images.githubusercontent.com/35549955/114301227-e805d880-9afe-11eb-8c3f-94e83e4d0562.png)
+###### TO-BE
+```html
+<div style="width: 100%;" ...
+```
+![스크린샷 2021-04-11 오후 7 47 50](https://user-images.githubusercontent.com/35549955/114301228-e9370580-9afe-11eb-820a-5b6cde09c811.png)
+
+----
+
 #### Flask 기초
  - Flask 템플릿 엔진을 통한 로그인, 로그아웃, 회원가입 정적페이지 작성완료
 
