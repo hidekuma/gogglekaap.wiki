@@ -4,6 +4,7 @@
 - https://github.com/hidekuma/gogglekaap/compare/2.32.0...2.33.0
 
 #### TODO
+- [ ] .dockerignore
 - [ ] Flask 도커라이징
 - [ ] WSGI 도커라이징
 
