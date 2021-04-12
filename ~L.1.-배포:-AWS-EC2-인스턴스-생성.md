@@ -10,6 +10,13 @@
 - [ ] ssh -i ~/.ssh/keypair.pem ubuntu@{ip}
   - [ ] 도커, 도커컴포즈 설치
   - [ ] docker.sock 퍼미션
+```bash
+sudo groupadd docker
+sudo usermod -aG docker ${USER}
+sudo service docker restart
+# ssh 재접속
+ssh -i ~/.ssh/keypair.pem ubuntu@{ip}
+```
 
 ![ubuntu20](https://user-images.githubusercontent.com/35549955/114408206-2628f800-9be4-11eb-94ab-92b7071e2aad.png)
 
