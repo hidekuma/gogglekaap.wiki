@@ -14,5 +14,6 @@ vi .env #
 # FLASK_ENV=production
 # SQLALCHEMY_DATABASE_URI='mysql+pymysql://root:password@{endpoint}/gogglekaap?charset=utf8'
 docker-compose up -d --build
+```
 
 ----
