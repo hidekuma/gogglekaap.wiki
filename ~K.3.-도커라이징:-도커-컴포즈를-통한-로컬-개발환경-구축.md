@@ -28,7 +28,18 @@ docker logs -tf gk-web
 ----
 
 ## 참고
-도커 컴포즈 파일명이 다를경우
+### gogglekaap/configs.py
+```python
+    @property
+    def SQLALCHEMY_DATABASE_URI(self):
+        db_env = os.environ.get('SQLALCHEMY_DATABASE_URI')
+        if db_env:
+            return db_env
+        return self.SQLALCHEMY_DATABASE_URI
+
+```
+
+### 도커 컴포즈 파일명이 다를경우
 ```bash
 docker-compose -f uwsgi.docker-compose.yml up --build -d      
 docker-compose -f uwsgi.docker-compose.yml down 
