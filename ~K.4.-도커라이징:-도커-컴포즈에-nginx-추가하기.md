@@ -5,6 +5,7 @@
 
 #### TODO
 - [ ] nginx 추가
+  - [설정](https://docs.gunicorn.org/en/latest/deploy.html?highlight=nginx#nginx-configuration)
 - [ ] 소켓 통신으로 전환
 ----
 
