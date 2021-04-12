@@ -8,7 +8,8 @@
 - [ ] 키페어 저장
   - [ ] 권한 변경 (chmod400): 소유자 외의 사용자가 접근이 불가능하며 수정이 가능해서는 안 됩니다.
 - [ ] ssh -i ~/.ssh/keypair.pem ubuntu@{ip}
-  - [ ] 도커, 도커컴포즈 설치
+  - [ ] 도커 설치
+  - [ ] 도커컴포즈 설치
   - [ ] docker.sock 퍼미션
 ```bash
 sudo groupadd docker
@@ -24,5 +25,6 @@ ssh -i ~/.ssh/keypair.pem ubuntu@{ip}
 
 #### 레퍼런스
 - https://docs.docker.com/engine/install/ubuntu/
+- https://docs.docker.com/compose/install/
 
 ----
