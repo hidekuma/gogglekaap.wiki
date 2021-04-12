@@ -6,6 +6,7 @@
 #### TODO
 - [ ] docker-compose.yml
 - [ ] .env 파일 작성
+- [ ] 도커 컴포즈 
 ----
 
 ## gunicorn
