@@ -6,7 +6,7 @@
 #### TODO
 - [ ] 추가시, WTF 장애
   - [ ] 개발환경에서 WTF_CSRF_ENABLED 설정
-  - TODO: Front 작업할때, 같이 해결
+  - TODO: [Front 작업할때, 같이 해결](https://github.com/hidekuma/gogglekaap/wiki/~D.1.-ajax-CSRF-%EC%B2%98%EB%A6%AC:-ajax%ED%98%B8%EC%B6%9C-%EC%8B%9C-CSRF-%ED%97%A4%EB%8D%94-%EC%A0%81%EC%9A%A9)
 - [ ] 유저 생성 API 작성
 - [ ] 로그인 해보기
 
