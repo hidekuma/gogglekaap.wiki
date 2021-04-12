@@ -3,9 +3,9 @@
 도커컴포즈 오버라이드 분기
 
 #### TODO
-- [ ] `git clone https://github.com/hidekuma/gogglekaap.git`
-- [ ] `.env` 파일 작성
-- [ ] `docker-compose up -d`
+- [ ] git clone
+- [ ] .env 파일 작성
+- [ ] 도커 기동
 
 ```bash
 git clone https://github.com/hidekuma/gogglekaap.git
