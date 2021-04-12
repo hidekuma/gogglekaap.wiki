@@ -4,7 +4,7 @@
 - https://github.com/hidekuma/gogglekaap/compare/2.12.0...2.13.0
 
 #### TODO
-- 페이지네이션 적용
+- [ ] 페이지네이션 적용
 ----
 
 #### 레퍼런스
