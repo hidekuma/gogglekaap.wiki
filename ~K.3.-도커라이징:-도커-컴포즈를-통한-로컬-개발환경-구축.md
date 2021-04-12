@@ -5,7 +5,7 @@
 
 #### TODO
 - [ ] docker-compose.yml
-- [ ] mysql 도커컴포즈에 적용 [참고](https://github.com/hidekuma/gogglekaap/wiki/H.1.-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4:-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EB%A1%9C%EC%BB%AC-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95)
+- [ ] mysql 도커컴포즈에 적용 - [참고](https://github.com/hidekuma/gogglekaap/wiki/H.1.-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4:-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EB%A1%9C%EC%BB%AC-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95)
 - [ ] .env 파일 작성
 - [ ] 도커 컴포즈 
 ----
