@@ -12,6 +12,7 @@
 ----
 
 #### MySQL with Docker
+[도커란?](https://github.com/hidekuma/gogglekaap/wiki/~K.1.-%EB%8F%84%EC%BB%A4%EB%9D%BC%EC%9D%B4%EC%A7%95:-%EB%8F%84%EC%BB%A4%EC%97%90-%EB%8C%80%ED%95%B4%EC%84%9C)
 ##### 1) 그냥 mysql 5.7로 런해보기
 ```bash
 docker run --rm --name testdb mysql:5.7
