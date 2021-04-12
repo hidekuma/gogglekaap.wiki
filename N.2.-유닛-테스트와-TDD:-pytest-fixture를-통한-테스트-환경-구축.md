@@ -4,7 +4,7 @@
 - https://github.com/hidekuma/gogglekaap/compare/1.21.0...1.22.0
 
 #### TODO
-- [ ] pytest 설치
+- [ ] pytest, pytest-watch 설치
 - [ ] pytest 작동원리
 - [ ] 테스트용 config 작성
 - [ ] test_route 작성
