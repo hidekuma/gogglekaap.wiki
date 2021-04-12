@@ -29,6 +29,7 @@ docker logs -tf gk-web
 
 ## 참고
 ### gogglekaap/configs.py
+이렇게도 적용할수 있음
 ```python
     @property
     def SQLALCHEMY_DATABASE_URI(self):
