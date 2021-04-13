@@ -18,7 +18,10 @@ git clone https://github.com/hidekuma/gogglekaap.git
 ```
 #### env 파일 작성
 ```bash
+# 디렉토리 진입
 cd gogglekaap
+
+# .env 작성
 cat .env
 FLASK_ENV=production
 SQLALCHEMY_DATABASE_URI='mysql+pymysql://root:password@{endpoint}/gogglekaap?charset=utf8'
