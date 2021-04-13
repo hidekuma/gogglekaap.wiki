@@ -22,6 +22,7 @@
 ----
 
 #### 레퍼런스
+- https://docs.python.org/ko/3/library/tempfile.html
 - https://docs.pytest.org/en/stable/contents.html
 - https://docs.pytest.org/en/stable/reference.html#pytest-fixture
 
