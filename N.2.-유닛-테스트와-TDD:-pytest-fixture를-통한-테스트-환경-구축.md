@@ -6,10 +6,9 @@
 #### TODO
 - [ ] pytest, pytest-watch 설치
   - [ ] requirements.txt 반영
-- [ ] pytest 작동원리
-- [ ] 테스트용 config 작성
-- [ ] test_route 작성
-
+- [ ] pytest의 항목 테스트 항목 선별기준
+- [ ] 테스트 스테이지 config 작성
+- [ ] 학습용 test_route.py 작성
 
 #### 플라스크 테스트 
 - https://flask.palletsprojects.com/en/1.1.x/testing
