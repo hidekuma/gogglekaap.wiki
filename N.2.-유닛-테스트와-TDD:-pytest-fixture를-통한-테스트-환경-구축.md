@@ -12,7 +12,7 @@
 
 ---- 
 
-#### 플라스크 테스트 
+#### 플라스크 테스트 예시
 - https://flask.palletsprojects.com/en/1.1.x/testing
 
 #### 테스트 항목 선별기준
@@ -24,7 +24,6 @@
 #### 레퍼런스
 - https://docs.pytest.org/en/stable/contents.html
 - https://docs.pytest.org/en/stable/reference.html#pytest-fixture
-- https://flask.palletsprojects.com/en/1.1.x/testing/
 
 ----
 
