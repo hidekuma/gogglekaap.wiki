@@ -29,6 +29,7 @@ SQLALCHEMY_DATABASE_URI='mysql+pymysql://root:password@{endpoint}/gogglekaap?cha
 
 #### 프로덕션 기동
 ```bash
+# 도커 컴포즈 파일을 명시(-f)한 파일 기반으로 백그라운드(-d)로 러닝(up)시켜라. 만약 빌드가 필요하다면 빌드하라(--build)
 docker-compose -f docker-compose.yml up -d --build
 ```
 ----
