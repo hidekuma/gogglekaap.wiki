@@ -11,6 +11,8 @@
   - [ ] 도커 설치
   - [ ] 도커컴포즈 설치
   - [ ] docker.sock 퍼미션
+
+#### 도커 유저 퍼미션 변경
 ```bash
 sudo groupadd docker
 sudo usermod -aG docker ${USER}
