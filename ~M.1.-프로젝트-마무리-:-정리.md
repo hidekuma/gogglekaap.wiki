@@ -4,5 +4,7 @@
 - 완전 삭제
 - 스케줄링 삭제
 - 도커 이미지 별도 저장 (AWS ECR, docker hub, docker registry ...)
+- /tmp 경로 마운팅
+- 도커의 세세한 리팩터링
 
 ----
