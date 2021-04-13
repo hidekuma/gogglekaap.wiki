@@ -11,7 +11,7 @@
 강의 후에 발견된 버그내용입니다.
 
 #### [리팩토링: 플라스크 매크로와 폼에 MDL 디자인 적용 - /static/_mdlforms.html](https://github.com/hidekuma/gogglekaap/wiki/I.2.-%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81:-%ED%94%8C%EB%9D%BC%EC%8A%A4%ED%81%AC-%EB%A7%A4%ED%81%AC%EB%A1%9C%EC%99%80-%ED%8F%BC%EC%97%90-MDL-%EB%94%94%EC%9E%90%EC%9D%B8-%EC%A0%81%EC%9A%A9)
-style 적용을 실수한 부분을 수정진행
+- style 적용을 실수한 부분을 수정진행
 
 ##### AS-IS
 ```html
