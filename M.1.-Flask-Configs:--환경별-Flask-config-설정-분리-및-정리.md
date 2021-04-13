@@ -8,6 +8,13 @@
 
 ----
 
+#### Flask 앱에 컨픽정의 예시
+```python
+app.config.from_object(config)
+```
+
+----
+
 #### 레퍼런스
 - https://flask.palletsprojects.com/en/1.1.x/config/
 
