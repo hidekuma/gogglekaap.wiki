@@ -4,8 +4,7 @@
 - https://github.com/hidekuma/gogglekaap/compare/1.20.0...1.21.0
 
 #### TODO
-- [ ] 관리되지않는 config 파일 별도로 관리하기
-- [ ] 스테이지 나누기
+- [ ] 관리되지않는 config 파일 스테이지 별로 관리하기
 
 ----
 
