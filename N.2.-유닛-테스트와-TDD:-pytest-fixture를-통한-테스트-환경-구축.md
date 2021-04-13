@@ -5,10 +5,11 @@
 
 #### TODO
 - [ ] pytest, pytest-watch 설치
+  - [ ] requirements.txt 반영
 - [ ] pytest 작동원리
 - [ ] 테스트용 config 작성
 - [ ] test_route 작성
-- [ ] requirements.txt 반영
+
 
 #### 플라스크 테스트 
 - https://flask.palletsprojects.com/en/1.1.x/testing
