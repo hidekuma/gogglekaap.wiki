@@ -23,6 +23,7 @@
 
 #### 레퍼런스
 - https://docs.python.org/ko/3/library/tempfile.html
+  - 이렇게 테스트 db자체를 tempfile로 만들어도 된다.
 - https://docs.pytest.org/en/stable/contents.html
 - https://docs.pytest.org/en/stable/reference.html#pytest-fixture
 
