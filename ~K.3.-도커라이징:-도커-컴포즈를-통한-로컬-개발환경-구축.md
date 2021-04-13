@@ -45,8 +45,8 @@ docker logs -tf gk-web
 
 ### 도커 컴포즈 파일명이 다를경우
 ```bash
-docker-compose -f uwsgi.docker-compose.yml up --build -d      
-docker-compose -f uwsgi.docker-compose.yml down 
+docker-compose -f docker-compose.yml up --build -d      
+docker-compose -f docker-compose.yml down 
 ```
 
 ----
