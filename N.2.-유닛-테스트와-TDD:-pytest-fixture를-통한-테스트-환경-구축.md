@@ -10,6 +10,8 @@
 - [ ] 테스트 스테이지 config 작성
 - [ ] 학습용 test_route.py 작성
 
+---- 
+
 #### 플라스크 테스트 
 - https://flask.palletsprojects.com/en/1.1.x/testing
 
