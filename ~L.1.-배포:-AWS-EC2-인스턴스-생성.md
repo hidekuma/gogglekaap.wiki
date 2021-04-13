@@ -14,6 +14,9 @@
 
 ----
 
+![ubuntu20](https://user-images.githubusercontent.com/35549955/114408206-2628f800-9be4-11eb-94ab-92b7071e2aad.png)
+
+
 #### 도커 유저 퍼미션 변경
 ```bash
 sudo groupadd docker
@@ -23,7 +26,11 @@ sudo service docker restart
 ssh -i ~/.ssh/keypair.pem ubuntu@{ip}
 ```
 
-![ubuntu20](https://user-images.githubusercontent.com/35549955/114408206-2628f800-9be4-11eb-94ab-92b7071e2aad.png)
+#### 도커 버전 확인 커맨드
+```bash
+docker --version
+docker-compose --versions
+```
 
 ----
 
