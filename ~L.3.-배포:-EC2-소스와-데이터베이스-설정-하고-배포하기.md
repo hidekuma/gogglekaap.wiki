@@ -12,13 +12,20 @@
   - [ ] .env 파일 작성
   - [ ] 도커 기동
 
+#### 소스코드 클론
 ```bash
 git clone https://github.com/hidekuma/gogglekaap.git
+```
+#### env 파일 작성
+```bash
 cd gogglekaap
-vi .env
-# FLASK_ENV=production
-# SQLALCHEMY_DATABASE_URI='mysql+pymysql://root:password@{endpoint}/gogglekaap?charset=utf8'
-docker-compose up -d --build
+cat .env
+FLASK_ENV=production
+SQLALCHEMY_DATABASE_URI='mysql+pymysql://root:password@{endpoint}/gogglekaap?charset=utf8'
 ```
 
+#### 프로덕션 기동
+```bash
+docker-compose -f docker-compose.yml up -d --build
+```
 ----
