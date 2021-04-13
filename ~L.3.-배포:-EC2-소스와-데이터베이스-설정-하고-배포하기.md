@@ -33,4 +33,8 @@ SQLALCHEMY_DATABASE_URI='mysql+pymysql://root:password@{endpoint}/gogglekaap?cha
 docker-compose -f docker-compose.yml up -d --build
 docker-compose -f docker-compose.yml down 
 ```
+#### 프로덕션 스탑
+```bash
+docker-compose -f docker-compose.yml down 
+```
 ----
