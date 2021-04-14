@@ -13,9 +13,9 @@
 
 - 신규생성
   - https://github.com/hidekuma/gogglekaap/blob/2.0.0/gogglekaap/templates/_modal_edit.html
-  - https://github.com/hidekuma/gogglekaap/blob/2.0.0/gogglekaap/static/js/ajax.js
-  - https://github.com/hidekuma/gogglekaap/blob/2.0.0/gogglekaap/static/js/index.js
-  - https://github.com/hidekuma/gogglekaap/blob/2.0.0/gogglekaap/static/js/style.js
+  - https://github.com/hidekuma/gogglekaap/blob/2.0.0/gogglekaap/static/js/ajax.js (다음시간 설명)
+  - https://github.com/hidekuma/gogglekaap/blob/2.0.0/gogglekaap/static/js/index.js (다음시간 설명)
+  - https://github.com/hidekuma/gogglekaap/blob/2.0.0/gogglekaap/static/js/style.js (다음시간 설명)
 - 변경
   - index.html
     - https://github.com/hidekuma/gogglekaap/compare/1.23.0...2.0.0#diff-c5074b48385a5675a17fe65e540b236b307e8395fc98effb3cb8dd417f7ffa39
