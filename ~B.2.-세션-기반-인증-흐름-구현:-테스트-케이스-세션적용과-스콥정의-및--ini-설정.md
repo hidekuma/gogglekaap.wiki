@@ -8,7 +8,8 @@
 - [ ] pytest.ini
 ```
 [pytest]
-addopts = -vv
+addopts = -sv
+
 ```
 - [ ] fixture - session scope
 - [ ] sqlite 삭제
