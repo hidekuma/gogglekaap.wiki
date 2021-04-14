@@ -11,10 +11,9 @@
 [pytest]
 addopts = -sv
 ```
-- [ ] fixture - session scope
-- [ ] sqlite 삭제
 - [ ] 테스트 클라이언트에 세션입히기
-
+  - [ ] fixture - session scope
+- [ ] 테스트 완료 후, 불필요 sqlite 디비파일 삭제
 
 ----
 
