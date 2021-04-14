@@ -7,10 +7,14 @@
 - https://github.com/hidekuma/gogglekaap/tree/2.0.0
 
 #### TODO
-- [ ] MDL 컴포넌트 핸들러
-- [ ] Masonry 레이아웃 리로드 (이미지)
+- [ ] MDL 컴포넌트 핸들러 리로드 (동적생성 시)
+- [ ] Masonry 공식문서
+  - [ ] 관련 스크립트 삽입 (index.html)
+  - [ ] sizer 설명
+  - [ ] 레이아웃 리로드 (이미지)
   - [ ] 각종 메서드
-- [ ] Ajax 호출방법
+  - [ ] 레이아웃 리프레시
+- [ ] Ajax
 
 ----
 
