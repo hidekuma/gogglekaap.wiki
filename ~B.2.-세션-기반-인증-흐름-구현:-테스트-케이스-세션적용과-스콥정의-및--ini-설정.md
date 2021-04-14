@@ -7,6 +7,7 @@
 - [ ] ptw
 - [ ] pytest.ini
 ```
+# 2.2.0 버전파일에 오타존재
 [pytest]
 addopts = -sv
 ```
