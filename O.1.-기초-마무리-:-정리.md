@@ -17,12 +17,13 @@
 ```html
 <div width="100%" ...
 ```
-![스크린샷 2021-04-11 오후 7 47 43](https://user-images.githubusercontent.com/35549955/114301227-e805d880-9afe-11eb-8c3f-94e83e4d0562.png)
+![as-is](https://user-images.githubusercontent.com/35549955/114301228-e9370580-9afe-11eb-820a-5b6cde09c811.png)
+
 ##### TO-BE
 ```html
 <div style="width: 100%;" ...
 ```
-![스크린샷 2021-04-11 오후 7 47 50](https://user-images.githubusercontent.com/35549955/114301228-e9370580-9afe-11eb-820a-5b6cde09c811.png)
+![to-be](https://user-images.githubusercontent.com/35549955/114301227-e805d880-9afe-11eb-8c3f-94e83e4d0562.png)
 
 ----
 
