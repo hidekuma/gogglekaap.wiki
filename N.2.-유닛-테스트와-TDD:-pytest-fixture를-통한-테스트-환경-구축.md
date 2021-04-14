@@ -16,9 +16,14 @@
 - https://flask.palletsprojects.com/en/1.1.x/testing
 
 #### 테스트 항목 선별기준
-- test_*.py
-- def test_*()
+- `test_*.py`
+- `def test_*()`
+등등 ..
 
+#### 커맨드
+```bash
+pytest -sv
+```
 ----
 
 #### 레퍼런스
