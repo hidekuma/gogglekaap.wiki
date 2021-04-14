@@ -4,6 +4,6 @@
 - https://github.com/hidekuma/gogglekaap/compare/2.5.0...2.6.0
 
 #### TODO
-- [ ] 단수 조회 API
+- [ ] 단수 조회 API 작성
 
 ----
