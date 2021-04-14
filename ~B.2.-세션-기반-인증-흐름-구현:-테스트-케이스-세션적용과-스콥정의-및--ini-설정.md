@@ -9,7 +9,6 @@
 ```
 [pytest]
 addopts = -sv
-
 ```
 - [ ] fixture - session scope
 - [ ] sqlite 삭제
