@@ -4,9 +4,8 @@
 - https://github.com/hidekuma/gogglekaap/compare/1.22.0...1.23.0
 
 #### TODO
-- [ ] conftest.py 작성
-  - 공통으로 사용되는 Fixture나 Module을 모아두는 파일, 모듈(디렉토리)별로 관리하는것을 선호.
-  - [ ] pytest 테스트 파일 분리 관리
-- [ ] /api/users/* 테스크 케이스 작성
-
+- [ ] /api/users/* 엔드포인트 테스트 케이스 작성
+  - 테스트 파일 추가생성 및 분리관리 필요
+    - [ ] fixture 공유를 위한 conftest.py 작성
+      - 모듈(디렉토리)별로 관리하는것을 선호
 ----
