@@ -17,6 +17,7 @@
 - [ ] Ajax, MEMO 스테이트 설명
 - [ ] style.js
 - [ ] index.js
+- [ ] 콘솔로그 확인
 
 ----
 
