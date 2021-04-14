@@ -8,6 +8,7 @@
   - [ ] requirements.txt 반영
 - [ ] pytest의 항목 테스트 항목 선별기준
 - [ ] 테스트 스테이지 config 작성
+  - [ ] gitignore에 *.db 추가된것 확인
 - [ ] 학습용 test_route.py 작성
 
 ---- 
