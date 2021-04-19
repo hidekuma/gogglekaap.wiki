@@ -17,5 +17,5 @@
 - Git
 - 서버 오케스트레이션 (쿠버네티스, 도커스웜 등)
 - database
-- [백엔드로드맵](https://www.google.com/search?q=backend+roadmap+2021&sxsrf=ALeKk00otcGfgGag0lLOHpCbXcQSbNxJVQ:1618844270508&source=lnms&tbm=isch&sa=X&ved=2ahUKEwj_usLtyIrwAhVQ62EKHffiBV4Q_AUoAXoECAEQAw&biw=1280&bih=1306)
+- [백엔드로드맵](https://roadmap.sh/backend)
 ----
