@@ -6,5 +6,6 @@
 - 도커 이미지 별도 저장 (AWS ECR, docker hub, docker registry ...)
 - /tmp 경로 마운팅 등의 도커의 세세한 리팩터링
 - 유저이미지 적재경로 변경 등
+- 퍼포먼스 향상을 위한 WSGI, NGINX등의 자세한 설정들이 필요
 
 ----
