@@ -9,10 +9,12 @@
 - 퍼포먼스 향상을 위한 WSGI, NGINX등의 자세한 설정들이 필요
 
 #### 계속해서 공부해야 할 것
+- 웹에 대한 전반적인 지식
+- linux
 - HTTP
 - Web Server
-- Docker
+- Docker 
+- Git
 - 서버 오케스트레이션 (쿠버네티스, 도커스웜 등)
-- linux
 - database
 ----
