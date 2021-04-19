@@ -71,6 +71,8 @@ pip install -f requirements.txt # 의존성 패키지 txt파일에 작성된 내
 #### 데이터베이스
 소스 버전에 따라 다르겠지만, 데이터베이스가 셋업되어야 정상동작하는 버전이 존재합니다. 이 경우 아래처럼 디비 업그레이드를 선진행이 필요합니다.
 ```bash
+docker stop testdb
+docker rm testdb
 docker run --rm -d --name testdb \
 -p 3306:3306 \
 -e MYSQL_DATABASE=gogglekaap \
