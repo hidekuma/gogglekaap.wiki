@@ -6,7 +6,6 @@
 #### TODO
 - [ ] pytest, pytest-watch 설치
   - [ ] requirements.txt 반영
-- [ ] pytest의 항목 테스트 항목 선별기준
 - [ ] 테스트 스테이지 config 작성
   - [ ] `.gitignore`에 `*.db` 추가된것 확인 (형상관리 하지 않음)
 - [ ] 학습용 test_route.py 작성
