@@ -12,6 +12,7 @@
 ----
 
 #### ERD
+참고 (https://github.com/hidekuma/gogglekaap/wiki/H.2.-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4:-RDBMS%EB%9E%80%3F)
 ![usermodelreal](https://user-images.githubusercontent.com/35549955/112934451-c4d14580-915c-11eb-8eeb-ecfe054fd90b.png)
 
 
