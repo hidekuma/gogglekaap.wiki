@@ -15,7 +15,7 @@
 docker build -t gktest .
 ```
 
-### gunicorn
+### run
 ```bash
 docker run --rm -it -d --name gktest -p 8080:8080 gktest
 ```
