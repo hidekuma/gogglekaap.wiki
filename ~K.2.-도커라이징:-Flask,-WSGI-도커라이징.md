@@ -32,5 +32,6 @@ docker logs -tf gktest
 #### 레퍼런스
 - https://docs.gunicorn.org/en/latest/run.html
 - https://uwsgi-docs.readthedocs.io/en/latest/WSGIquickstart.html
+- https://docs.docker.com/engine/reference/builder/
 
 ----
