@@ -2,6 +2,9 @@
 
 도커컴포즈 오버라이드 분기
 
+#### 소스버전
+- https://github.com/hidekuma/gogglekaap/compare/2.35.0...2.36.0
+
 #### TODO
 - [ ] 도커 오버라이드 작성
   - [ ] 3306 포트 제거
