@@ -10,6 +10,12 @@
  * Debug mode: off
 ```
 
+#### 플라스크 버전
+Flask 1.1.2 버전으로 강의진행을 하였습니다. Flask 2.x가 릴리즈 됨에따라, 강의 진행시에 하기 커맨드로 설치해주세요.
+```bash
+pip install flask==1.1.2
+```
+
 #### TODO
 - [ ] gitignore 세팅
   - https://www.toptal.com/developers/gitignore
@@ -18,7 +24,7 @@
     - `*.db`: sqlite 
 - [ ] 가상환경설치
   - [ ] vscode 인터프리터 설정 (커맨드 쉬프트 P)
-- [ ] flask 설치
+- [ ] flask 설치 (1.1.2)
 - [ ] 의존성 기록 (requirements.txt 작성)
   - [ ] requirements.txt 기반 삭제, 생성 시뮬
 - [ ] [app.py 작성](https://flask.palletsprojects.com/en/1.1.x/quickstart/)
